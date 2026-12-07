@@ -86,6 +86,15 @@
       font-size: 12px;
       margin-top: 20px;
     }
+	
+	.store-link {
+		display: block;
+		margin-top: 12px;
+		text-align: center;
+		font-size: 13px;
+		color: #566c4a;
+		text-decoration: underline;
+	}
   </style>
 </head>
 
@@ -118,6 +127,11 @@
     <button id="addButton">
       Pridať do Seed Mate
     </button>
+	
+	<a class="store-link"
+	   href="https://play.google.com/store/apps/details?id=com.terramate.seedmate">
+		Seed Mate na Google Play
+	</a>
 
     <div class="footer">
       Seed Mate · TerraMate
@@ -192,10 +206,29 @@
       formatSowing(getValue('ss'), getValue('sm'))
     );
 
-    document.getElementById('addButton').onclick = () => {
-      window.location.href =
-        'seedmate://import' + window.location.search;
-    };
+	document.getElementById('addButton').onclick = () => {
+		const playStoreUrl =
+			'https://play.google.com/store/apps/details?id=com.terramate.seedmate';
+
+		const isAndroid = /Android/i.test(navigator.userAgent);
+
+		if (isAndroid) {
+			const intentUrl =
+				'intent://import' +
+				window.location.search +
+				'#Intent;' +
+				'scheme=seedmate;' +
+				'package=com.terramate.seedmate;' +
+				'S.browser_fallback_url=' +
+				encodeURIComponent(playStoreUrl) +
+				';end';
+
+			window.location.href = intentUrl;
+		} else {
+			window.location.href = playStoreUrl;
+		}
+	};
+
   </script>
 
 </body>
