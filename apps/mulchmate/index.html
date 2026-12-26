@@ -301,10 +301,23 @@ function setLanguage(lang, remember = false) {
   document.querySelectorAll('[data-lang]').forEach(el => el.setAttribute('aria-pressed', String(el.dataset.lang === lang)));
   if (remember) { try { localStorage.setItem('terramateLanguage', lang); } catch {} }
 }
-let preferred = navigator.language.toLowerCase().split('-')[0];
-try { preferred = localStorage.getItem('terramateLanguage') || preferred; } catch {}
-if (preferred === 'cz') preferred = 'cs';
-setLanguage(preferred);
+function syncLanguage() {
+  let preferred;
+  try {
+    preferred = localStorage.getItem('terramateLanguage');
+    if (!preferred) {
+      preferred = localStorage.getItem('terramate-language');
+      if (preferred) localStorage.setItem('terramateLanguage', preferred === 'cz' ? 'cs' : preferred);
+    }
+  } catch (_) {}
+  const code = (preferred || navigator.language || 'en').toLowerCase().split('-')[0];
+  setLanguage(code === 'cz' ? 'cs' : code);
+}
+syncLanguage();
+window.addEventListener('pageshow', syncLanguage);
+window.addEventListener('storage', event => {
+  if (event.key === 'terramateLanguage' || event.key === null) syncLanguage();
+});
 document.querySelectorAll('[data-lang]').forEach(el => el.addEventListener('click', () => setLanguage(el.dataset.lang, true)));
 </script>
 </body>
