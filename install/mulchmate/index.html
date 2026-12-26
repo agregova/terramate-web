@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-Z87QJ7DY18"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-Z87QJ7DY18');
+  </script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title data-i18n="title">Mulch Mate: Free Mulch Calculator | TerraMate Apps</title>
+<meta content="Free mulch calculator for garden beds. Calculate volume, bags and cost." name="description"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Lora:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<style>
+    :root {
+      --primary: #2f5d3a;
+      --primary-dark: #24492d;
+      --primary-light: #edf5ee;
+      --text: #2b2b2b;
+      --muted: #666;
+      --border: #e5e5e5;
+      --background: #fafaf8;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', system-ui, sans-serif;
+      background: var(--background);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 0 24px;
+    }
+
+    .hero {
+      position: relative;
+      min-height: 560px;
+
+      background:
+        linear-gradient(rgba(0,0,0,.38), rgba(0,0,0,.28)),
+        url("../../images/landpage_garden.png") center center / cover no-repeat;
+
+      display: flex;
+      align-items: flex-end;
+    }
+
+    .hero-content {
+      width: 100%;
+      max-width: 900px;
+      margin: auto;
+      padding: 0 24px 34px;
+      color: white;
+    }
+
+    .hero h1 {
+      margin: 0;
+
+      font-family: Georgia, 'Lora', serif;
+      font-weight: 700;
+
+      font-size: clamp(2.8rem, 7vw, 4.5rem);
+      line-height: 1.05;
+
+      color: rgba(255,255,255,0.96);
+    }
+
+    .hero p {
+      max-width: 620px;
+
+      margin: 12px 0 0;
+
+      font-size: 1.2rem;
+
+      color: rgba(255,255,255,0.94);
+    }
+
+    section {
+      margin-top: 52px;
+    }
+
+    h2 {
+      margin: 0 0 20px;
+
+      color: var(--primary);
+
+      font-size: 1.8rem;
+    }
+
+    h3 {
+      margin-top: 0;
+    }
+
+    .intro {
+      max-width: 720px;
+
+      font-size: 1.08rem;
+    }
+
+    .download-grid {
+      display: grid;
+
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+
+      gap: 20px;
+
+      margin-top: 26px;
+    }
+
+    .card {
+      background: white;
+
+      border: 1px solid var(--border);
+
+      border-radius: 16px;
+
+      padding: 26px;
+
+      box-shadow: 0 2px 8px rgba(0,0,0,.05);
+    }
+
+    .download-card {
+      text-align: center;
+    }
+
+    .platform {
+      margin-bottom: 4px;
+
+      font-size: 1.35rem;
+      font-weight: 700;
+
+      color: var(--primary);
+    }
+
+    .platform-note {
+      min-height: 52px;
+
+      margin-top: 0;
+
+      color: var(--muted);
+    }
+
+    /*
+      QR PLACEHOLDER
+
+      Neskôr môžeš tento DIV nahradiť napr.:
+
+      <img
+        class="qr-code"
+        src="images/qr-google-play.png"
+        alt="QR code for Mulch Mate on Google Play"
+      >
+    */
+
+    .qr-placeholder {
+      width: min(240px, 100%);
+
+      aspect-ratio: 1 / 1;
+
+      margin: 24px auto;
+
+      border: 2px dashed #a9b7ab;
+
+      border-radius: 14px;
+
+      background: var(--primary-light);
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      padding: 24px;
+
+      color: var(--primary);
+
+      font-weight: 600;
+
+      text-align: center;
+    }
+
+    .qr-code {
+      display: block;
+
+      width: min(240px, 100%);
+      height: auto;
+
+      margin: 24px auto;
+
+      border-radius: 12px;
+    }
+
+    .button {
+      display: inline-block;
+
+      background: var(--primary);
+
+      color: white;
+
+      padding: 12px 18px;
+
+      border-radius: 10px;
+
+      font-weight: 600;
+
+      text-decoration: none;
+
+      transition: background .15s ease;
+    }
+
+    .button:hover {
+      background: var(--primary-dark);
+
+      text-decoration: none;
+    }
+
+    .install-steps {
+      max-width: 310px;
+
+      margin: 16px auto 0;
+
+      color: var(--muted);
+
+      font-size: .95rem;
+    }
+
+    .features {
+      display: grid;
+
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+
+      gap: 16px;
+    }
+
+    .feature {
+      background: var(--primary-light);
+
+      border-radius: 14px;
+
+      padding: 20px;
+    }
+
+    .feature strong {
+      display: block;
+
+      margin-bottom: 6px;
+
+      color: var(--primary);
+    }
+
+    a {
+      color: var(--primary);
+
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      margin-top: 64px;
+
+      padding: 32px 0;
+
+      border-top: 1px solid var(--border);
+
+      color: var(--muted);
+
+      text-align: center;
+
+      font-size: .95rem;
+    }
+
+    @media (max-width: 700px) {
+
+      .hero {
+        min-height: 440px;
+      }
+
+      .download-grid,
+      .features {
+        grid-template-columns: 1fr;
+      }
+
+      .platform-note {
+        min-height: auto;
+      }
+
+    }
+
+  
+.site-nav {max-width:900px;margin:auto;padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.9rem;font-weight:600;} .languages {display:flex;gap:4px;} .languages button {font:inherit;color:var(--primary);background:transparent;border:1px solid transparent;border-radius:6px;padding:5px 8px;cursor:pointer;} .languages button[aria-pressed=true] {background:var(--primary-light);border-color:var(--primary);} @media (max-width:700px), (hover:none) and (pointer:coarse) { .qr-code,.qr-placeholder,.platform-note {display:none;} }
+</style>
+</head>
+<body><nav class="site-nav"><a data-i18n="home" href="/">← TerraMate Home</a><div aria-label="Language" class="languages"><button data-lang="en" type="button">EN</button><button data-lang="cs" type="button">CZ</button><button data-lang="sk" type="button">SK</button></div></nav>
+<header class="hero">
+<div class="hero-content">
+<h1>Mulch Mate</h1>
+<p data-i18n="slogan">Less guessing. More gardening.</p>
+</div>
+</header>
+<main class="container">
+<section>
+<h2 data-i18n="memory">Calculate mulch with confidence</h2>
+<p class="intro" data-i18n="intro">Mulch Mate is a free mulch calculator for gardeners. Calculate mulch volume, the number of bags and total cost for multiple garden beds.</p>
+</section>
+<section>
+<h2 data-i18n="get">Get Mulch Mate on your phone</h2>
+<div class="download-grid">
+<!-- ANDROID -->
+<div class="card download-card">
+<div class="platform">
+          Android
+        </div>
+<p class="platform-note" data-i18n="androidNote">Scan the QR code with your phone to open Mulch Mate on Google Play.</p>
+<img alt="Mulch Mate on Google Play QR code" class="qr-code" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAcIAAAHCAQAAAABUY/ToAAADfElEQVR4nO2cXaqjQBCFT41CHtsd3KXYO5glhdmZLuUuYKB9DChnHrqr1STMwCWXOHLqQULiR3egqD71o0Z8zcYfXwQBkSJFihQpUqTI45FWrIXF/P1iwGSbi8XJ74pv3q3IY5EgSaInSaaGZAI4BBJAQyDQLTXc3Dz8X/9T5PeTk8eXsWtyqsYBi2ETkQCYWfu6NUWek7RrWgx9WsyunIE+AWYdYPHb1hR5OrKhxakFh+lCDlMLDt++psgTkIHMrjJ2i2HsGlrEYhZdFAEASM6vW1PkqcjRzMw6AH1qiD4ByJoagF0/WwBYclr2qjVFnoQE9waEGRzCDAANOaAhek/JNqa8TOSOtAjA4mSWRfT180Iy1bzMQ9BWXf+P/1Pkd5BeH0peC6ohCAgz0HMumrqvUUpxSOTO3IeAcmSlJlcR3a+KiOaQZXejs0zknRUVhCaHoDspVEJQAopQckI+JPKBXMzi5EXonjezGG6egwWSw3QpaVp81ZoiT0F6VAnlkmtBPT0Y0YvVroeUl4m8t/Usy5dSGkKRR0PVQ9z4lXxI5FOSzDlYcaTVfUoIArDxsHfvVuThyHAzYGph0T3HIhaza/I7R7uQv7oXrinyHGTVQ3ONQ8BukmgGmYBd00xnmciNrfWh7DRM6/yQn2/rD2vXQz4k0m3Ny7wC1HheFsqlBKhQMjT5kMi9rb0OP7JqjTEXprFpeKwDsfIhkdWKD3HeRqQ+V4VKnTo7V/5OfXuRD+Y+sUpnjzlbbyo/QPUhkX8jLVY9hDBjHYhFPtqmtoxXxyPsVuRhyNIhG3/+BjF1MKCdDQEgps6Y54fCzQgAHDsY37dbkUckd5raFU8ZiGWdH/IMTXpI5BMrLpGwa3Ps22e19UHKh0Q+2EZTD5v6EOv8kCf9a64mHxL5SJp1DYGpRUm/JssqyCIAi2iI0fzhjvjm3Yo8Fvn4XAdqyz7UAIU6H0vNU4t8Sq7v/ShH1mcL8rPND9iX5n2dcnz3bkUei3x874fLI2+aseohn1XrFYdEPiH9vR85GI122eRlFgOJcX3E9UVrijwnmd8Yk5P5yWx7AXZvbzjCbkUekwyk2cfNMHYAxo8Z+VOtOxZHOsZuRb6ffKKHqpdsqtOzt2CT5odE3tua0WMVzEzNZi7NM/oZq7qWD4l0M/77nqemd5yLFClSpEiRIk9C/gGGF2hfqSTRmAAAAABJRU5ErkJggg=="/>
+<a class="button" data-i18n="play" href="https://play.google.com/store/apps/details?id=com.terramate.mulchmate" rel="noopener noreferrer" target="_blank">Open Google Play</a>
+</div>
+<!-- IPHONE -->
+<div class="card download-card">
+<div class="platform">
+          iPhone &amp; iPad
+        </div>
+<p class="platform-note" data-i18n="iosNote">Scan the QR code to open Mulch Mate on your iPhone or iPad.</p>
+<img alt="Mulch Mate on iPhone QR code" class="qr-code" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAXIAAAFyAQAAAADAX2ykAAACc0lEQVR4nO2bQWrlMAyGP40DXTrQA7yjODfokcoc6d0gPkoP8CBZPkjQLGwnfh2GTiENdZFXcfItBELSL9kR5TMr/voUDsYbb7zxxhtv/L94yatDpF/TM1FEZJjLt+FEe4w/mA+qqjoBYXKqo1eVAac64lRVVR/5r7bH+IP5OUeo/u5XIUxAmEAGQES6s+0x/hi+e7eX8PakEq49Gi93UeZz7TH+WP69f5V5FcAtAh0SrufaY/yxPKm45vrrVEcA/JLyc3q3I+N3s9/4/+KjiIj0IK+TU8LbkwJOZaDI6VPtMf4gPuXnhyHlKuDvQuwd4B8HmN/NfuM/WDn5TqAjoCNOwS9pW9qlBcvPTfKbvnKLBF078DeBubyPPUKYUDnHHuOP5bf4dZq3k1PwmuovQTelZfHbIJ/9i9echvd3QReq+ZXl5xb5EpdspRdXyrH/y8nm39b4Er/Jgwtk/xaRlfrfCdNXLfOqE8gwdxCmVYiXe9JTIpcFGc62x/ij+FpfhVSJF/ZtVYktP7fIZ7/l0aTTPSHXStqbfxvlN/9Crr9b/FLpK+uPGuWr84VKNQMPo6vJ9HOjfBW/uQmmPkTS0Zfsbf5tka/7383J5Zurnsy/LfOhDLGA2uf5A6vdr2uTT+cI5XTXLcDaEa7Pi6STwvl5AX/r9Bx7jP8SPuxFGKfEfk/XeaYlw5n2GH8QX53/ZsFM7pQelLT1Rz+El9cJiD3IkG5yLBAvavH7Q/jYU+aTezi/2f3nRvniOK/ADBpfbh3x5ZaFV7q64e9i+qplfr8/OWyHwMz51mQed5xpj/EH8aIfM9Wy/7uNN9544403/gD+D69U/K5GvgSKAAAAAElFTkSuQmCC"/>
+<a class="button" data-i18n="open" href="/mulchmate/" rel="noopener noreferrer" target="_blank">Open Mulch Mate</a>
+<p class="install-steps" data-steps="">
+
+          Open Mulch Mate in Safari,
+          tap <strong>Share</strong>
+          →
+          <strong>Add to Home Screen</strong>.
+
+        </p>
+</div>
+</div>
+</section>
+<section>
+<h2 data-i18n="simple">Simple by design</h2>
+<div class="features">
+<div class="feature"><strong data-i18n="featureTitle0">🌿 Your garden beds</strong><span data-i18n="featureBody0">Calculate rectangular, circular and custom areas for multiple beds.</span></div>
+<div class="feature"><strong data-i18n="featureTitle1">🧮 Plan your purchase</strong><span data-i18n="featureBody1">Calculate mulch volume, bag count and cost in metric or US units.</span></div>
+<div class="feature"><strong data-i18n="featureTitle2">🌿 Calm &amp; private</strong><span data-i18n="featureBody2">Offline. No account. No ads.</span></div>
+</div>
+</section>
+<section>
+<div class="card">
+<h3 data-i18n="try">Try Mulch Mate online</h3>
+<p data-i18n="tryNote">You can also open Mulch Mate directly in your browser without installing anything.</p>
+<p>
+<a data-i18n="tryLink" href="/mulchmate/">Try Mulch Mate Online →</a>
+</p>
+</div>
+</section>
+</main>
+<footer>
+<a href="/">
+    TerraMate Apps
+  </a>
+
+   · 
+
+  <a data-i18n="privacy" href="/privacy/mulchmate/">Privacy Policy</a>
+<br/><br/>
+
+  hello@terramate.app
+
+  <br/><span data-i18n="made">Made with 🌿 for plant lovers.</span></footer>
+<script>
+const translations = {"slogan": {"en": "Less guessing. More gardening.", "cs": "Méně odhadování. Více zahradničení.", "sk": "Menej odhadovania. Viac záhradníčenia."}, "memory": {"en": "Calculate mulch with confidence", "cs": "Výpočet mulče bez odhadování", "sk": "Výpočet mulču bez odhadovania"}, "get": {"en": "Get Mulch Mate on your phone", "cs": "Mulch Mate ve vašem telefonu", "sk": "Mulch Mate vo vašom telefóne"}, "simple": {"en": "Simple by design", "cs": "Jednoduchost především", "sk": "Jednoduchosť predovšetkým"}, "intro": {"en": "Mulch Mate is a free mulch calculator for gardeners. Calculate mulch volume, the number of bags and total cost for multiple garden beds.", "cs": "Mulch Mate je bezplatná kalkulačka mulče pro zahrádkáře. Vypočítejte objem mulče, počet pytlů a celkovou cenu pro více záhonů.", "sk": "Mulch Mate je bezplatná kalkulačka mulču pre záhradkárov. Vypočítajte objem mulču, počet vriec a celkovú cenu pre viac záhonov."}, "androidNote": {"en": "Scan the QR code with your phone to open Mulch Mate on Google Play.", "cs": "Naskenujte QR kód telefonem a otevřete Mulch Mate na Google Play.", "sk": "Naskenujte QR kód telefónom a otvorte Mulch Mate v Google Play."}, "iosNote": {"en": "Scan the QR code to open Mulch Mate on your iPhone or iPad.", "cs": "Naskenujte QR kód a otevřete Mulch Mate na iPhonu nebo iPadu.", "sk": "Naskenujte QR kód a otvorte Mulch Mate na iPhone alebo iPade."}, "play": {"en": "Open Google Play", "cs": "Otevřít Google Play", "sk": "Otvoriť Google Play"}, "open": {"en": "Open Mulch Mate", "cs": "Otevřít Mulch Mate", "sk": "Otvoriť Mulch Mate"}, "steps": {"en": "Open Mulch Mate in Safari, tap <strong>Share</strong> → <strong>Add to Home Screen</strong>.", "cs": "Otevřete Mulch Mate v Safari, klepněte na <strong>Sdílet</strong> → <strong>Přidat na plochu</strong>.", "sk": "Otvorte Mulch Mate v Safari, klepnite na <strong>Zdieľať</strong> → <strong>Pridať na plochu</strong>."}, "featureTitle0": {"en": "🌿 Your garden beds", "cs": "🌿 Vaše záhony", "sk": "🌿 Vaše záhony"}, "featureBody0": {"en": "Calculate rectangular, circular and custom areas for multiple beds.", "cs": "Vypočítejte plochu více záhonů: obdélníkových, kruhových i s vlastní výměrou.", "sk": "Vypočítajte plochu viacerých záhonov: obdĺžnikových, kruhových aj s vlastnou výmerou."}, "featureTitle1": {"en": "🧮 Plan your purchase", "cs": "🧮 Plánování nákupu", "sk": "🧮 Plánovanie nákupu"}, "featureBody1": {"en": "Calculate mulch volume, bag count and cost in metric or US units.", "cs": "Vypočítejte objem mulče, počet pytlů a cenu v metrických nebo amerických jednotkách.", "sk": "Vypočítajte objem mulču, počet vriec a cenu v metrických alebo amerických jednotkách."}, "featureTitle2": {"en": "🌿 Calm & private", "cs": "🌿 Klid a soukromí", "sk": "🌿 Pokoj a súkromie"}, "featureBody2": {"en": "Offline. No account. No ads.", "cs": "Offline. Bez účtu. Bez reklam.", "sk": "Offline. Bez účtu. Bez reklám."}, "try": {"en": "Try Mulch Mate online", "cs": "Vyzkoušejte Mulch Mate online", "sk": "Vyskúšajte Mulch Mate online"}, "tryNote": {"en": "You can also open Mulch Mate directly in your browser without installing anything.", "cs": "Mulch Mate můžete otevřít přímo v prohlížeči bez instalace.", "sk": "Mulch Mate môžete otvoriť priamo v prehliadači bez inštalácie."}, "tryLink": {"en": "Try Mulch Mate Online →", "cs": "Vyzkoušet Mulch Mate online →", "sk": "Vyskúšať Mulch Mate online →"}, "privacy": {"en": "Privacy Policy", "cs": "Ochrana osobních údajů", "sk": "Ochrana osobných údajov"}, "made": {"en": "Made with 🌿 for plant lovers.", "cs": "Vytvořeno s 🌿 pro milovníky rostlin.", "sk": "Vytvorené s 🌿 pre milovníkov rastlín."}, "title": {"en": "Mulch Mate: Free Mulch Calculator | TerraMate Apps", "cs": "Mulch Mate: Bezplatná kalkulačka mulče | TerraMate Apps", "sk": "Mulch Mate: Bezplatná kalkulačka mulču | TerraMate Apps"}, "description": {"en": "Free mulch calculator for garden beds. Calculate volume, bags and cost.", "cs": "Bezplatná kalkulačka mulče pro záhony. Výpočet objemu, počtu pytlů a ceny.", "sk": "Bezplatná kalkulačka mulču pre záhony. Výpočet objemu, počtu vriec a ceny."}, "home": {"en": "← TerraMate Home", "cs": "← Hlavní stránka TerraMate", "sk": "← Hlavná stránka TerraMate"}};
+const key = 'terramateLanguage';
+function normalize(v) { return v === 'cz' ? 'cs' : ['en','cs','sk'].includes(v) ? v : null; }
+function readLanguage() { try { return normalize(localStorage.getItem(key)) || normalize(localStorage.getItem('terramate-language')) || normalize(navigator.language.slice(0,2)) || 'en'; } catch { return normalize(navigator.language.slice(0,2)) || 'en'; } }
+function applyLanguage(lang) { document.documentElement.lang=lang; document.querySelectorAll('[data-i18n]').forEach(el=>{el.textContent=translations[el.dataset.i18n][lang];}); document.querySelector('[data-steps]').innerHTML=translations.steps[lang]; document.querySelector('meta[name=description]').content=translations.description[lang]; document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===lang))); }
+document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>{const lang=b.dataset.lang; try {localStorage.setItem(key,lang);} catch {} applyLanguage(lang);}));
+window.addEventListener('pageshow',()=>applyLanguage(readLanguage())); window.addEventListener('storage',e=>{if(e.key===key || e.key===null) applyLanguage(readLanguage());}); applyLanguage(readLanguage());
+</script></body>
+</html>
