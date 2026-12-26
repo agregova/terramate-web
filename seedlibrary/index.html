@@ -76,6 +76,10 @@
       cursor: pointer;
     }
 
+    [hidden] {
+      display: none !important;
+    }
+
     button:hover {
       background: #455a3b;
     }
@@ -124,14 +128,18 @@
       <span class="value" id="starting"></span>
     </div>
 
-    <button id="addButton">
+    <button id="addButton" hidden>
       Pridať do Seed Mate
     </button>
 	
-	<a class="store-link"
+	<a class="store-link" id="playStoreLink" hidden
 	   href="https://play.google.com/store/apps/details?id=com.terramate.seedmate">
 		Seed Mate na Google Play
 	</a>
+
+    <a class="store-link" id="websiteLink" href="https://terramate.app/">
+      Seed Mate na TerraMate.app
+    </a>
 
     <div class="footer">
       Seed Mate · TerraMate
@@ -206,28 +214,25 @@
       formatSowing(getValue('ss'), getValue('sm'))
     );
 
-	document.getElementById('addButton').onclick = () => {
-		const playStoreUrl =
-			'https://play.google.com/store/apps/details?id=com.terramate.seedmate';
+    const isAndroid = /Android/i.test(navigator.userAgent);
+    const addButton = document.getElementById('addButton');
+    const playStoreLink = document.getElementById('playStoreLink');
+    const websiteLink = document.getElementById('websiteLink');
 
-		const isAndroid = /Android/i.test(navigator.userAgent);
+    addButton.hidden = !isAndroid;
+    playStoreLink.hidden = !isAndroid;
+    websiteLink.hidden = isAndroid;
 
-		if (isAndroid) {
-			const intentUrl =
-				'intent://import' +
-				window.location.search +
-				'#Intent;' +
-				'scheme=seedmate;' +
-				'package=com.terramate.seedmate;' +
-				'S.browser_fallback_url=' +
-				encodeURIComponent(playStoreUrl) +
-				';end';
-
-			window.location.href = intentUrl;
-		} else {
-			window.location.href = playStoreUrl;
-		}
-	};
+    if (isAndroid) {
+      addButton.onclick = () => {
+        const intentUrl =
+          'intent://import' + window.location.search +
+          '#Intent;scheme=seedmate;package=com.terramate.seedmate;' +
+          'S.browser_fallback_url=' +
+          encodeURIComponent(playStoreLink.href) + ';end';
+        window.location.href = intentUrl;
+      };
+    }
 
   </script>
 
