@@ -140,17 +140,26 @@
       text-align: center;
       font-size: .95rem;
     }
+      .language-switch { position: absolute; top: 16px; right: 24px; display: flex; gap: 4px; background: rgba(0,0,0,.45); border-radius: 20px; padding: 4px; }
+    .language-switch button { font: inherit; font-size: .85rem; color: white; background: transparent; border: 0; border-radius: 16px; padding: 5px 10px; cursor: pointer; }
+    .language-switch button[aria-pressed="true"] { background: white; color: var(--primary); font-weight: 600; }
+    .language-switch button:focus-visible { outline: 2px solid white; outline-offset: 2px; }
   </style>
 </head>
 <body>
 
 <header class="hero">
+  <nav class="language-switch" aria-label="Language">
+    <button type="button" data-lang="en" lang="en" aria-pressed="true">EN</button>
+    <button type="button" data-lang="cs" lang="cs" aria-pressed="false">CZ</button>
+    <button type="button" data-lang="sk" lang="sk" aria-pressed="false">SK</button>
+  </nav>
 
   <div class="hero-content">
 
-    <h1>Your garden has a memory</h1>
+    <h1 data-i18n="0">Your garden has a memory</h1>
 
-    <p>
+    <p data-i18n="1">
       Remember every season
     </p>
 
@@ -161,17 +170,17 @@
 <main class="container">
 
   <section>
-    <h2>Apps</h2>
+    <h2 data-i18n="2">Apps</h2>
 
     <div class="card">
       <h3>🌿 Mulch Mate</h3>
 
-      <p>
+      <p data-i18n="3">
         Calculate mulch volume and bags for your garden beds quickly and accurately.
       </p>
 
       <p>
-        <a href="/apps/mulchmate/" target="_self">
+        <a href="/apps/mulchmate/" target="_self" data-i18n="4">
           Try Mulch Mate Online
         </a>
       </p>
@@ -179,7 +188,7 @@
       <p>
         <a href="https://play.google.com/store/apps/details?id=com.terramate.mulchmate"
            target="_blank"
-           rel="noopener noreferrer">
+           rel="noopener noreferrer" data-i18n="5">
           Download Mulch Mate on Google Play
         </a>
       </p>
@@ -188,21 +197,19 @@
     <div class="card">
       <h3>🌱 Flower Mate</h3>
 
-      <p>
-        Your personal offline plant journal and plant encyclopedia.
-        Keep photos, notes, flowering time, sunlight, watering,
-        height and hardiness in one place.
+      <p data-i18n="6">
+        Your personal offline plant journal and plant encyclopedia. Keep photos, notes, flowering time, sunlight, watering, height and hardiness in one place.
       </p>
 
       <p>
-        <a href="/apps/floramate/" target="_self">
+        <a href="/apps/floramate/" target="_self" data-i18n="7">
           Try Flower Mate Online
         </a>
       </p>
       <p>
         <a href="https://terramate.app/install/florarmate/"
            target="_blank"
-           rel="noopener noreferrer">
+           rel="noopener noreferrer" data-i18n="8">
           Download Flower Mate for your phone
         </a>
       </p>
@@ -212,33 +219,41 @@
     <div class="card">
       <h3>🌾 Seed Mate</h3>
 
-      <p>
+      <p data-i18n="9">
         Organize your seed collection, track varieties and never lose valuable seeds again.
       </p>
 
 	<p>
-	  <a href="/seedmate/" target="_self">
+	  <a href="/seedmate/" target="_self" data-i18n="10">
 		Try Seed Mate Online
 	  </a>
 	</p>
+
+      <p>
+        <a href="https://play.google.com/store/apps/details?id=com.terramate.seedmate"
+           target="_blank"
+           rel="noopener noreferrer" data-i18n="11">
+          Download Seed Mate on Google Play
+        </a>
+      </p>
     </div>
 
   </section>
 
   <section>
-    <h2>Privacy Policies</h2>
+    <h2 data-i18n="12">Privacy Policies</h2>
 
     <div class="card">
       <p>
-        <a href="/privacy/floramate/">Flower Mate Privacy Policy</a>
+        <a href="/privacy/floramate/" data-i18n="13">Flower Mate Privacy Policy</a>
       </p>
 
       <p>
-        <a href="/privacy/mulchmate/">Mulch Mate Privacy Policy</a>
+        <a href="/privacy/mulchmate/" data-i18n="14">Mulch Mate Privacy Policy</a>
       </p>
 
       <p>
-        <a href="/privacy/seedmate/">Seed Mate Privacy Policy</a>
+        <a href="/privacy/seedmate/" data-i18n="15">Seed Mate Privacy Policy</a>
       </p>
     </div>
   </section>
@@ -247,9 +262,32 @@
 
 <footer>
   hello@terramate.app<br>
-  <a href="/terms.html">Terms and Conditions</a><br>
-  Made with 🌿 for plant lovers.
+  <a href="/terms.html" data-i18n="16">Terms and Conditions</a><br>
+  <span data-i18n="17">Made with 🌿 for plant lovers.</span>
 </footer>
 
+<script>
+  const translations = {"en": ["Your garden has a memory", "Remember every season", "Apps", "Calculate mulch volume and bags for your garden beds quickly and accurately.", "Try Mulch Mate Online", "Download Mulch Mate on Google Play", "Your personal offline plant journal and plant encyclopedia. Keep photos, notes, flowering time, sunlight, watering, height and hardiness in one place.", "Try Flower Mate Online", "Download Flower Mate for your phone", "Organize your seed collection, track varieties and never lose valuable seeds again.", "Try Seed Mate Online", "Download Seed Mate on Google Play", "Privacy Policies", "Flower Mate Privacy Policy", "Mulch Mate Privacy Policy", "Seed Mate Privacy Policy", "Terms and Conditions", "Made with 🌿 for plant lovers."], "cs": ["Vaše zahrada má paměť", "Uchovejte si vzpomínky na každou sezónu", "Aplikace", "Rychlý a přesný výpočet objemu mulče a počtu pytlů pro vaše záhony.", "Vyzkoušet Mulch Mate online", "Stáhnout Mulch Mate z Google Play", "Osobní offline deník rostlin a rostlinná encyklopedie. Fotografie, poznámky, doba kvetení, světelné nároky, zálivka, výška a mrazuvzdornost na jednom místě.", "Vyzkoušet Flower Mate online", "Stáhnout Flower Mate do telefonu", "Uspořádejte si sbírku semínek, mějte přehled o odrůdách a neztrácejte cenná semínka.", "Vyzkoušet Seed Mate online", "Stáhnout Seed Mate z Google Play", "Zásady ochrany osobních údajů", "Flower Mate – ochrana osobních údajů", "Mulch Mate – ochrana osobních údajů", "Seed Mate – ochrana osobních údajů", "Obchodní podmínky", "Vytvořeno s 🌿 pro milovníky rostlin."], "sk": ["Vaša záhrada má pamäť", "Uchovajte si spomienky na každú sezónu", "Aplikácie", "Rýchly a presný výpočet objemu mulču a počtu vriec pre vaše záhony.", "Vyskúšať Mulch Mate online", "Stiahnuť Mulch Mate z Google Play", "Osobný offline denník rastlín a encyklopédia rastlín. Fotografie, poznámky, obdobie kvitnutia, svetelné nároky, zálievka, výška a mrazuvzdornosť na jednom mieste.", "Vyskúšať Flower Mate online", "Stiahnuť Flower Mate do telefónu", "Usporiadajte si zbierku semienok, majte prehľad o odrodách a nestrácajte cenné semienka.", "Vyskúšať Seed Mate online", "Stiahnuť Seed Mate z Google Play", "Zásady ochrany osobných údajov", "Flower Mate – ochrana osobných údajov", "Mulch Mate – ochrana osobných údajov", "Seed Mate – ochrana osobných údajov", "Obchodné podmienky", "Vytvorené s 🌿 pre milovníkov rastlín."]};
+  const languageLabels = {en: 'Language', cs: 'Jazyk', sk: 'Jazyk'};
+  function setLanguage(lang, remember = false) {
+    if (!Object.hasOwn(translations, lang)) lang = 'en';
+    document.documentElement.lang = lang;
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      el.textContent = translations[lang][Number(el.dataset.i18n)];
+    });
+    document.querySelector('.language-switch').setAttribute('aria-label', languageLabels[lang]);
+    document.querySelectorAll('[data-lang]').forEach(button => {
+      button.setAttribute('aria-pressed', String(button.dataset.lang === lang));
+    });
+    if (remember) { try { localStorage.setItem('terramate-language', lang); } catch (_) {} }
+  }
+  let savedLanguage;
+  try { savedLanguage = localStorage.getItem('terramate-language'); } catch (_) {}
+  const browserLanguage = (navigator.language || 'en').toLowerCase().split('-')[0];
+  setLanguage(savedLanguage || browserLanguage);
+  document.querySelectorAll('[data-lang]').forEach(button => {
+    button.addEventListener('click', () => setLanguage(button.dataset.lang, true));
+  });
+</script>
 </body>
 </html>
