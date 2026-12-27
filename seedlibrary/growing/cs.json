@@ -1,7 +1,7 @@
 {
   "tomato": {
     "title": "Jak pěstovat rajčata",
-    "sowing": "Únor až březen, do hloubky 0,5–1 cm. Ideální teplota klíčení je 22–25 °C.",
+    "seedStarting": "V únoru až březnu uvnitř, 0,5–1 cm hluboko. Ideální teplota klíčení 22–25 °C.",
     "planting": "Ven po posledních mrazech, obvykle v polovině května. Rozestup 50–70 cm podle odrůdy.",
     "location": "Slunné, teplé místo s výživnou a propustnou půdou.",
     "care": "Pravidelně zalévejte ke kořenům. Tyčkové odrůdy potřebují oporu a vyštipování bočních výhonů.",
@@ -9,7 +9,7 @@
   },
   "artichoke": {
     "title": "Jak pěstovat artyčok",
-    "sowing": "Předpěstujte v únoru až březnu.",
+    "seedStarting": "Únor až březen uvnitř, 1–2 cm hluboko.",
     "planting": "V květnu vysaďte asi 80–100 cm od sebe.",
     "location": "Slunné, chráněné místo s výživnou půdou.",
     "care": "Zalévejte a před zimou chraňte před mrazem.",
@@ -17,7 +17,7 @@
   },
   "basil": {
     "title": "Jak pěstovat bazalku",
-    "sowing": "Vysévejte v březnu až dubnu mělce do tepla.",
+    "seedStarting": "Březen až duben uvnitř, semena jen lehce zasypte.",
     "planting": "Ven vysaďte po mrazech, 20–30 cm od sebe.",
     "location": "Teplé slunné místo.",
     "care": "Zaštipujte vrcholy a pravidelně zalévejte.",
@@ -25,7 +25,7 @@
   },
   "eggplant": {
     "title": "Jak pěstovat lilek",
-    "sowing": "Předpěstujte v únoru až březnu v teple.",
+    "seedStarting": "Únor až březen v teplém interiéru, 0,5–1 cm hluboko.",
     "planting": "Po mrazech vysaďte 50–60 cm od sebe.",
     "location": "Velmi teplé, slunné a chráněné místo.",
     "care": "Udržujte rovnoměrnou vlhkost, případně podepřete.",
@@ -33,7 +33,7 @@
   },
   "sweetPotato": {
     "title": "Jak pěstovat batáty",
-    "sowing": "Na jaře připravte zakořeněné výhonky z hlíz.",
+    "propagation": "Na jaře připravte zakořeněné výhonky z hlíz.",
     "planting": "Vysazujte koncem května do teplé půdy, 30–40 cm od sebe.",
     "location": "Slunné místo s kyprou půdou.",
     "care": "Zalévejte hlavně při zakořeňování.",
@@ -41,14 +41,14 @@
   },
   "broadBean": {
     "title": "Jak pěstovat bob",
-    "sowing": "Vysévejte přímo v březnu až dubnu, 5 cm hluboko a 15–20 cm od sebe.",
+    "directSowing": "Vysévejte přímo v březnu až dubnu, 5 cm hluboko a 15–20 cm od sebe.",
     "location": "Slunné místo s půdou zadržující vláhu.",
     "care": "Zalévejte při kvetení, vyšší rostliny podepřete.",
     "harvest": "Mladá semena sklízejte z naplněných lusků."
   },
   "broccoli": {
     "title": "Jak pěstovat brokolici",
-    "sowing": "Předpěstujte od března, pro podzimní sklizeň i v létě.",
+    "seedStarting": "Březen až duben pod krytem, pro podzimní sklizeň červen až červenec, 1 cm hluboko.",
     "planting": "Vysaďte 40–50 cm od sebe.",
     "location": "Slunné místo s výživnou půdou.",
     "care": "Pravidelně zalévejte, chraňte sítí před škůdci.",
@@ -63,58 +63,61 @@
   },
   "onion": {
     "title": "Jak pěstovat cibuli",
-    "sowing": "Semena vysévejte v březnu až dubnu.",
-    "planting": "Sazečku vysaďte na jaře, 8–10 cm od sebe.",
+    "seedStarting": "Únor až březen uvnitř, 1 cm hluboko.",
+    "directSowing": "Březen až duben přímo na záhon, 1–2 cm hluboko.",
+    "planting": "Sazečku vysaďte na jaře, předpěstované sazenice v dubnu, 8–10 cm od sebe.",
     "location": "Slunná, kyprá půda.",
     "care": "Udržujte bez plevele, před dozráním omezte zálivku.",
     "harvest": "Sklízejte po přirozeném polehnutí natě."
   },
   "zucchini": {
     "title": "Jak pěstovat cuketu",
-    "sowing": "Předpěstujte v dubnu nebo vysejte v květnu po mrazech.",
-    "planting": "Nechte asi 80–100 cm mezi rostlinami.",
+    "seedStarting": "Duben uvnitř do samostatných nádob, 2–3 cm hluboko.",
+    "directSowing": "Od poloviny května po mrazech do prohřáté půdy, 2–3 cm hluboko.",
+    "planting": "Po posledních mrazech. Nechte asi 80–100 cm mezi rostlinami.",
     "location": "Slunné místo s půdou obohacenou kompostem.",
     "care": "Zalévejte ke kořenům a mulčujte.",
     "harvest": "Mladé plody sklízejte pravidelně."
   },
   "beet": {
     "title": "Jak pěstovat řepu",
-    "sowing": "Vysévejte přímo od dubna do června, 2–3 cm hluboko.",
+    "directSowing": "Vysévejte přímo od dubna do června, 2–3 cm hluboko.",
     "location": "Slunné místo, kyprá půda.",
     "care": "Vyjednoťte na 8–10 cm a udržujte vláhu.",
     "harvest": "Sklízejte bulvy podle požadované velikosti."
   },
   "blackRadish": {
     "title": "Jak pěstovat černou ředkev",
-    "sowing": "Zimní odrůdy vysévejte v červenci až srpnu, 1–2 cm hluboko.",
+    "directSowing": "Zimní odrůdy vysévejte v červenci až srpnu, 1–2 cm hluboko.",
     "location": "Slunné místo s hlubokou kyprou půdou.",
     "care": "Vyjednoťte na 10–15 cm, rovnoměrně zalévejte.",
     "harvest": "Sklízejte na podzim před silnými mrazy."
   },
   "bean": {
     "title": "Jak pěstovat fazole",
-    "sowing": "Vysévejte v květnu po mrazech do teplé půdy, 3–5 cm hluboko.",
+    "directSowing": "Vysévejte v květnu po mrazech do teplé půdy, 3–5 cm hluboko.",
     "location": "Slunné místo s propustnou půdou.",
     "care": "Tyčkovým odrůdám dejte oporu, zalévejte při kvetení.",
     "harvest": "Sklízejte mladé lusky nebo zralá suchá semena podle odrůdy."
   },
   "fennel": {
     "title": "Jak pěstovat fenykl",
-    "sowing": "Bulvový fenykl vysévejte podle odrůdy, často v červnu až červenci.",
+    "directSowing": "Bulvový fenykl vysévejte v červnu až červenci podle odrůdy, 1–2 cm hluboko.",
     "location": "Slunné místo s výživnou půdou.",
     "care": "Vyjednoťte na 20–30 cm a pravidelně zalévejte.",
     "harvest": "Bulvy sklízejte před vybíháním do květu."
   },
   "pea": {
     "title": "Jak pěstovat hrách",
-    "sowing": "Vysévejte přímo v březnu až dubnu, 3–5 cm hluboko.",
+    "directSowing": "Vysévejte přímo v březnu až dubnu, 3–5 cm hluboko.",
     "location": "Slunné místo s propustnou půdou.",
     "care": "Vyšším odrůdám dejte oporu, zalévejte při kvetení.",
     "harvest": "Sklízejte lusky podle typu odrůdy."
   },
   "kohlrabi": {
     "title": "Jak pěstovat kedluben",
-    "sowing": "Předpěstujte od února do března nebo vysévejte postupně na jaře.",
+    "seedStarting": "Únor až březen pod krytem, 1 cm hluboko.",
+    "directSowing": "Duben až červenec podle odrůdy, 1 cm hluboko.",
     "planting": "Vysaďte 25–30 cm od sebe, ne příliš hluboko.",
     "location": "Slunné místo s výživnou půdou.",
     "care": "Udržujte rovnoměrnou vlhkost.",
@@ -122,7 +125,7 @@
   },
   "cabbage": {
     "title": "Jak pěstovat zelí",
-    "sowing": "Předpěstujte od února do dubna podle odrůdy.",
+    "seedStarting": "Únor až duben pod krytem podle odrůdy, 1 cm hluboko.",
     "planting": "Vysaďte 40–60 cm od sebe.",
     "location": "Slunné místo s výživnou půdou.",
     "care": "Zalévejte a chraňte sítí před škůdci.",
@@ -130,7 +133,7 @@
   },
   "cauliflower": {
     "title": "Jak pěstovat květák",
-    "sowing": "Předpěstujte na jaře nebo v létě podle odrůdy.",
+    "seedStarting": "Únor až duben pod krytem pro rané odrůdy, květen až červen pro podzimní, 1 cm hluboko.",
     "planting": "Vysaďte 45–60 cm od sebe.",
     "location": "Slunné místo s výživnou půdou.",
     "care": "Udržujte stálou vláhu, chraňte před škůdci.",
@@ -138,29 +141,32 @@
   },
   "kale": {
     "title": "Jak pěstovat kadeřávek",
-    "sowing": "Vysévejte na jaře až začátkem léta.",
+    "seedStarting": "Březen až květen pod krytem podle odrůdy, 1 cm hluboko.",
+    "directSowing": "Duben až červen podle odrůdy, 1 cm hluboko.",
     "planting": "Vysaďte 40–60 cm od sebe.",
     "location": "Slunce nebo polostín, výživná půda.",
     "care": "Zalévejte a chraňte sítí před škůdci.",
-    "harvest": "Listy sklízejte postupně odspodu."
+    "harvest": "Listový kel sklízejte odspodu, hlávkový po vytvoření hlávky."
   },
   "corn": {
     "title": "Jak pěstovat kukuřici",
-    "sowing": "Vysévejte v květnu do teplé půdy, 3–5 cm hluboko.",
+    "seedStarting": "Koncem dubna v samostatných nádobách, 2–3 cm hluboko.",
+    "directSowing": "Vysévejte v květnu do teplé půdy, 3–5 cm hluboko.",
+    "planting": "Předpěstované rostliny vysaďte po mrazech, 25–35 cm od sebe.",
     "location": "Slunné místo s výživnou půdou.",
     "care": "Pěstujte v blocích pro dobré opylení, zalévejte při kvetení.",
     "harvest": "Cukrovou kukuřici sklízejte v mléčné zralosti, suché typy po dozrání."
   },
   "chard": {
     "title": "Jak pěstovat mangold",
-    "sowing": "Vysévejte přímo od dubna do července, 2–3 cm hluboko.",
+    "directSowing": "Vysévejte přímo od dubna do července, 2–3 cm hluboko.",
     "location": "Slunce nebo polostín, výživná půda.",
     "care": "Vyjednoťte na 25–35 cm a pravidelně zalévejte.",
     "harvest": "Odebírejte vnější listy, srdíčko nechte růst."
   },
   "melon": {
     "title": "Jak pěstovat meloun",
-    "sowing": "Předpěstujte v dubnu v teple.",
+    "seedStarting": "Duben v teplém interiéru, 2–3 cm hluboko.",
     "planting": "Po mrazech vysaďte 80–120 cm od sebe podle odrůdy.",
     "location": "Velmi teplé slunné místo.",
     "care": "Zalévejte ke kořenům, zajistěte opylení.",
@@ -168,14 +174,14 @@
   },
   "carrot": {
     "title": "Jak pěstovat mrkev",
-    "sowing": "Vysévejte přímo od března do června, 1–2 cm hluboko.",
+    "directSowing": "Vysévejte přímo od března do června, 1–2 cm hluboko.",
     "location": "Slunné místo s hlubokou půdou bez kamenů.",
     "care": "Vyjednoťte na 3–5 cm, udržujte vláhu při klíčení.",
     "harvest": "Sklízejte podle velikosti a odrůdy."
   },
   "pepper": {
     "title": "Jak pěstovat papriku",
-    "sowing": "Předpěstujte v únoru až březnu v teple.",
+    "seedStarting": "Únor až březen v teplém interiéru, 0,5–1 cm hluboko.",
     "planting": "Po mrazech vysaďte 40–50 cm od sebe.",
     "location": "Teplé, slunné a chráněné místo.",
     "care": "Pravidelně zalévejte a případně podepřete.",
@@ -183,29 +189,30 @@
   },
   "parsnip": {
     "title": "Jak pěstovat pastinák",
-    "sowing": "Čerstvá semena vysévejte přímo v březnu až dubnu, 1–2 cm hluboko.",
+    "directSowing": "Čerstvá semena vysévejte přímo v březnu až dubnu, 1–2 cm hluboko.",
     "location": "Slunné místo s hlubokou kyprou půdou.",
     "care": "Udržujte vláhu při pomalém klíčení, vyjednoťte na 10 cm.",
     "harvest": "Kořeny sklízejte od podzimu, i po mírných mrazech."
   },
   "pattypan": {
     "title": "Jak pěstovat patizon",
-    "sowing": "Předpěstujte v dubnu nebo vysejte po mrazech v květnu.",
-    "planting": "Vysaďte 80–100 cm od sebe.",
+    "seedStarting": "Duben uvnitř do samostatných nádob, 2–3 cm hluboko.",
+    "directSowing": "Od poloviny května po mrazech do prohřáté půdy, 2–3 cm hluboko.",
+    "planting": "Po posledních mrazech. Vysaďte 80–100 cm od sebe.",
     "location": "Slunné místo s výživnou půdou.",
     "care": "Zalévejte ke kořenům a mulčujte.",
     "harvest": "Sklízejte mladé plody pravidelně."
   },
   "parsley": {
     "title": "Jak pěstovat petržel",
-    "sowing": "Vysévejte přímo v březnu až dubnu, mělce.",
+    "directSowing": "Březen až duben přímo na záhon, 0,5–1 cm hluboko.",
     "location": "Slunce nebo polostín, kyprá půda.",
     "care": "Udržujte vláhu při pomalém klíčení; kořenové odrůdy vyjednoťte.",
     "harvest": "Nať sklízejte průběžně, kořeny na podzim."
   },
   "leek": {
     "title": "Jak pěstovat pór",
-    "sowing": "Předpěstujte v únoru až dubnu podle odrůdy.",
+    "seedStarting": "Únor až duben pod krytem podle odrůdy, 1 cm hluboko.",
     "planting": "Vysaďte 10–15 cm od sebe do hlubších jamek.",
     "location": "Slunné místo s výživnou půdou.",
     "care": "Zalévejte a postupně přihrnujte půdu ke stonkům.",
@@ -213,14 +220,15 @@
   },
   "radish": {
     "title": "Jak pěstovat ředkvičku",
-    "sowing": "Vysévejte přímo na jaře a koncem léta, 1–2 cm hluboko.",
+    "directSowing": "Vysévejte přímo na jaře a koncem léta, 1–2 cm hluboko.",
     "location": "Slunce nebo lehký polostín.",
     "care": "Vyjednoťte na 3–5 cm, rovnoměrně zalévejte.",
     "harvest": "Sklízejte mladé bulvičky před dřevnatěním."
   },
   "lettuce": {
     "title": "Jak pěstovat salát",
-    "sowing": "Vysévejte mělce od jara, postupně podle odrůdy.",
+    "seedStarting": "Únor až duben pod krytem, semena jen lehce zasypte.",
+    "directSowing": "Březen až září podle odrůdy, semena jen lehce zasypte.",
     "planting": "Hlávkové odrůdy vysaďte 25–30 cm od sebe.",
     "location": "Slunce, v létě i polostín.",
     "care": "Pravidelně zalévejte a chraňte před slimáky.",
@@ -228,7 +236,7 @@
   },
   "asparagus": {
     "title": "Jak pěstovat chřest",
-    "sowing": "Semena předpěstujte na jaře; jednodušší je začít kořenovými korunami.",
+    "seedStarting": "Březen až duben v nádobách, 1–2 cm hluboko. Jednodušší je výsadba kořenových korun.",
     "planting": "Koruny vysaďte na jaře 30–40 cm od sebe.",
     "location": "Trvalé slunné místo s hlubokou propustnou půdou.",
     "care": "Nechte nať po sklizni růst a na podzim odumřít.",
@@ -236,30 +244,32 @@
   },
   "spinach": {
     "title": "Jak pěstovat špenát",
-    "sowing": "Vysévejte přímo v březnu až dubnu nebo koncem léta, 1–2 cm hluboko.",
+    "directSowing": "Vysévejte přímo v březnu až dubnu nebo koncem léta, 1–2 cm hluboko.",
     "location": "Slunce nebo polostín, vlhká půda.",
     "care": "Vyjednoťte na 5–10 cm a pravidelně zalévejte.",
     "harvest": "Sklízejte listy před vybíháním do květu."
   },
   "pumpkin": {
     "title": "Jak pěstovat dýni",
-    "sowing": "Předpěstujte v dubnu nebo vysejte v květnu po mrazech.",
-    "planting": "Nechte 1–2 m nebo více podle vzrůstu odrůdy.",
+    "seedStarting": "Duben uvnitř do samostatných nádob, 2–3 cm hluboko.",
+    "directSowing": "Od poloviny května po mrazech do prohřáté půdy, 2–3 cm hluboko.",
+    "planting": "Po posledních mrazech. Nechte 1–2 m nebo více podle vzrůstu odrůdy.",
     "location": "Slunné místo s půdou bohatou na kompost.",
     "care": "Zalévejte ke kořenům a mulčujte.",
     "harvest": "Zimní dýně sklízejte zralé před mrazem, se stopkou."
   },
   "cucumber": {
     "title": "Jak pěstovat okurky",
-    "sowing": "Předpěstujte v dubnu nebo vysejte v květnu po mrazech.",
-    "planting": "Vysaďte 30–50 cm od sebe podle způsobu pěstování.",
+    "seedStarting": "Duben uvnitř do samostatných nádob, 2–3 cm hluboko.",
+    "directSowing": "Od poloviny května po mrazech do prohřáté půdy, 2–3 cm hluboko.",
+    "planting": "Po posledních mrazech. Vysaďte 30–50 cm od sebe podle způsobu pěstování.",
     "location": "Teplé slunné místo s výživnou půdou.",
     "care": "Pravidelně zalévejte ke kořenům, můžete použít oporu.",
     "harvest": "Plody sklízejte často, dokud jsou mladé."
   },
   "celery": {
     "title": "Jak pěstovat celer",
-    "sowing": "Předpěstujte v únoru až březnu, semena jen jemně přitlačte k povrchu.",
+    "seedStarting": "Únor až březen uvnitř. Semena přitlačte na povrch, potřebují světlo.",
     "planting": "V květnu vysaďte 30–40 cm od sebe, srdíčko nezahrnujte.",
     "location": "Výživná půda s dostatkem vláhy.",
     "care": "Pravidelně zalévejte a mulčujte.",

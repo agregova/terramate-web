@@ -1,7 +1,7 @@
 {
   "tomato": {
     "title": "Ako pestovať paradajky",
-    "sowing": "Február až marec, do hĺbky 0,5–1 cm. Ideálna teplota klíčenia je 22–25 °C.",
+    "seedStarting": "Vo februári až marci v interiéri, 0,5–1 cm hlboko. Ideálna teplota klíčenia 22–25 °C.",
     "planting": "Von po posledných mrazoch, spravidla v polovici mája. Rozstup 50–70 cm podľa odrody.",
     "location": "Slnečné, teplé miesto s výživnou a priepustnou pôdou.",
     "care": "Pravidelne zalievajte ku koreňom. Tyčkové odrody potrebujú oporu a vyštipovanie bočných výhonkov.",
@@ -9,7 +9,7 @@
   },
   "artichoke": {
     "title": "Ako pestovať artičok",
-    "sowing": "Predpestujte vo februári až marci.",
+    "seedStarting": "Február až marec v interiéri, 1–2 cm hlboko.",
     "planting": "V máji vysaďte približne 80–100 cm od seba.",
     "location": "Slnečné, chránené miesto s výživnou pôdou.",
     "care": "Zalievajte a pred zimou chráňte pred mrazom.",
@@ -17,7 +17,7 @@
   },
   "basil": {
     "title": "Ako pestovať bazalku",
-    "sowing": "Vysievajte v marci až apríli plytko do tepla.",
+    "seedStarting": "Marec až apríl v interiéri, semená len jemne zasypte.",
     "planting": "Von vysaďte po mrazoch, 20–30 cm od seba.",
     "location": "Teplé slnečné miesto.",
     "care": "Zaštipujte vrcholy a pravidelne zalievajte.",
@@ -25,7 +25,7 @@
   },
   "eggplant": {
     "title": "Ako pestovať baklažán",
-    "sowing": "Predpestujte vo februári až marci v teple.",
+    "seedStarting": "Február až marec v teplom interiéri, 0,5–1 cm hlboko.",
     "planting": "Po mrazoch vysaďte 50–60 cm od seba.",
     "location": "Veľmi teplé, slnečné a chránené miesto.",
     "care": "Udržujte rovnomernú vlhkosť, podľa potreby podoprite.",
@@ -33,7 +33,7 @@
   },
   "sweetPotato": {
     "title": "Ako pestovať batáty",
-    "sowing": "Na jar pripravte zakorenené výhonky z hľúz.",
+    "propagation": "Na jar pripravte zakorenené výhonky z hľúz.",
     "planting": "Vysádzajte koncom mája do teplej pôdy, 30–40 cm od seba.",
     "location": "Slnečné miesto s kyprou pôdou.",
     "care": "Zalievajte najmä počas zakoreňovania.",
@@ -41,14 +41,14 @@
   },
   "broadBean": {
     "title": "Ako pestovať bôb",
-    "sowing": "Vysievajte priamo v marci až apríli, 5 cm hlboko a 15–20 cm od seba.",
+    "directSowing": "Vysievajte priamo v marci až apríli, 5 cm hlboko a 15–20 cm od seba.",
     "location": "Slnečné miesto s pôdou zadržiavajúcou vlahu.",
     "care": "Zalievajte pri kvitnutí, vyššie rastliny podoprite.",
     "harvest": "Mladé semená zbierajte z naplnených strukov."
   },
   "broccoli": {
     "title": "Ako pestovať brokolicu",
-    "sowing": "Predpestujte od marca, na jesenný zber aj v lete.",
+    "seedStarting": "Marec až apríl pod krytom, na jesenný zber jún až júl, 1 cm hlboko.",
     "planting": "Vysaďte 40–50 cm od seba.",
     "location": "Slnečné miesto s výživnou pôdou.",
     "care": "Pravidelne zalievajte, chráňte sieťou pred škodcami.",
@@ -63,58 +63,61 @@
   },
   "onion": {
     "title": "Ako pestovať cibuľu",
-    "sowing": "Semená vysievajte v marci až apríli.",
-    "planting": "Sadzačku vysaďte na jar, 8–10 cm od seba.",
+    "seedStarting": "Február až marec v interiéri, 1 cm hlboko.",
+    "directSowing": "Marec až apríl priamo do záhona, 1–2 cm hlboko.",
+    "planting": "Sadzačku vysaďte na jar, predpestované sadenice v apríli, 8–10 cm od seba.",
     "location": "Slnečná, kyprá pôda.",
     "care": "Udržujte bez buriny, pred dozretím obmedzte zálievku.",
     "harvest": "Zbierajte po prirodzenom poľahnutí vňate."
   },
   "zucchini": {
     "title": "Ako pestovať cuketu",
-    "sowing": "Predpestujte v apríli alebo vysejte v máji po mrazoch.",
-    "planting": "Nechajte približne 80–100 cm medzi rastlinami.",
+    "seedStarting": "Apríl v interiéri do samostatných nádob, 2–3 cm hlboko.",
+    "directSowing": "Od polovice mája po mrazoch do zohriatej pôdy, 2–3 cm hlboko.",
+    "planting": "Po posledných mrazoch. Nechajte približne 80–100 cm medzi rastlinami.",
     "location": "Slnečné miesto s kompostom obohatenou pôdou.",
     "care": "Zalievajte ku koreňom a mulčujte.",
     "harvest": "Mladé plody zbierajte pravidelne."
   },
   "beet": {
     "title": "Ako pestovať cviklu",
-    "sowing": "Vysievajte priamo od apríla do júna, 2–3 cm hlboko.",
+    "directSowing": "Vysievajte priamo od apríla do júna, 2–3 cm hlboko.",
     "location": "Slnečné miesto, kyprá pôda.",
     "care": "Vyjednoťte na 8–10 cm a udržujte vlahu.",
     "harvest": "Zbierajte buľvy podľa požadovanej veľkosti."
   },
   "blackRadish": {
     "title": "Ako pestovať čiernu reďkev",
-    "sowing": "Zimné odrody vysievajte v júli až auguste, 1–2 cm hlboko.",
+    "directSowing": "Zimné odrody vysievajte v júli až auguste, 1–2 cm hlboko.",
     "location": "Slnečné miesto s hlbokou kyprou pôdou.",
     "care": "Vyjednoťte na 10–15 cm, rovnomerne zalievajte.",
     "harvest": "Zbierajte na jeseň pred silnými mrazmi."
   },
   "bean": {
     "title": "Ako pestovať fazuľu",
-    "sowing": "Vysievajte v máji po mrazoch do teplej pôdy, 3–5 cm hlboko.",
+    "directSowing": "Vysievajte v máji po mrazoch do teplej pôdy, 3–5 cm hlboko.",
     "location": "Slnečné miesto s priepustnou pôdou.",
     "care": "Ťahavým odrodám dajte oporu, zalievajte pri kvitnutí.",
     "harvest": "Zbierajte mladé struky alebo zrelé suché semená podľa odrody."
   },
   "fennel": {
     "title": "Ako pestovať fenikel",
-    "sowing": "Buľvový fenikel vysievajte podľa odrody, často v júni až júli.",
+    "directSowing": "Buľvový fenikel vysievajte v júni až júli podľa odrody, 1–2 cm hlboko.",
     "location": "Slnečné miesto s výživnou pôdou.",
     "care": "Vyjednoťte na 20–30 cm a pravidelne zalievajte.",
     "harvest": "Buľvy zbierajte pred vybiehaním do kvetu."
   },
   "pea": {
     "title": "Ako pestovať hrach",
-    "sowing": "Vysievajte priamo v marci až apríli, 3–5 cm hlboko.",
+    "directSowing": "Vysievajte priamo v marci až apríli, 3–5 cm hlboko.",
     "location": "Slnečné miesto s priepustnou pôdou.",
     "care": "Vyšším odrodám dajte oporu, zalievajte pri kvitnutí.",
     "harvest": "Zbierajte struky podľa typu odrody."
   },
   "kohlrabi": {
     "title": "Ako pestovať kaleráb",
-    "sowing": "Predpestujte od februára do marca alebo vysievajte postupne na jar.",
+    "seedStarting": "Február až marec pod krytom, 1 cm hlboko.",
+    "directSowing": "Apríl až júl podľa odrody, 1 cm hlboko.",
     "planting": "Vysaďte 25–30 cm od seba, nie príliš hlboko.",
     "location": "Slnečné miesto s výživnou pôdou.",
     "care": "Udržujte rovnomernú vlhkosť.",
@@ -122,7 +125,7 @@
   },
   "cabbage": {
     "title": "Ako pestovať kapustu",
-    "sowing": "Predpestujte od februára do apríla podľa odrody.",
+    "seedStarting": "Február až apríl pod krytom podľa odrody, 1 cm hlboko.",
     "planting": "Vysaďte 40–60 cm od seba.",
     "location": "Slnečné miesto s výživnou pôdou.",
     "care": "Zalievajte a chráňte sieťou pred škodcami.",
@@ -130,7 +133,7 @@
   },
   "cauliflower": {
     "title": "Ako pestovať karfiol",
-    "sowing": "Predpestujte na jar alebo v lete podľa odrody.",
+    "seedStarting": "Február až apríl pod krytom pre skoré odrody, máj až jún pre jesenné, 1 cm hlboko.",
     "planting": "Vysaďte 45–60 cm od seba.",
     "location": "Slnečné miesto s výživnou pôdou.",
     "care": "Udržujte stálu vlahu, chráňte pred škodcami.",
@@ -138,7 +141,8 @@
   },
   "kale": {
     "title": "Ako pestovať kel",
-    "sowing": "Vysievajte na jar až začiatkom leta.",
+    "seedStarting": "Marec až máj pod krytom podľa odrody, 1 cm hlboko.",
+    "directSowing": "Apríl až jún podľa odrody, 1 cm hlboko.",
     "planting": "Vysaďte 40–60 cm od seba.",
     "location": "Slnko alebo polotieň, výživná pôda.",
     "care": "Zalievajte a chráňte sieťou pred škodcami.",
@@ -146,21 +150,23 @@
   },
   "corn": {
     "title": "Ako pestovať kukuricu",
-    "sowing": "Vysievajte v máji do teplej pôdy, 3–5 cm hlboko.",
+    "seedStarting": "Koncom apríla v samostatných nádobách, 2–3 cm hlboko.",
+    "directSowing": "Vysievajte v máji do teplej pôdy, 3–5 cm hlboko.",
+    "planting": "Predpestované rastliny vysaďte po mrazoch, 25–35 cm od seba.",
     "location": "Slnečné miesto s výživnou pôdou.",
     "care": "Pestujte v blokoch pre dobré opelenie, zalievajte pri kvitnutí.",
     "harvest": "Cukrovú kukuricu zbierajte v mliečnej zrelosti, suché typy po dozretí."
   },
   "chard": {
     "title": "Ako pestovať mangold",
-    "sowing": "Vysievajte priamo od apríla do júla, 2–3 cm hlboko.",
+    "directSowing": "Vysievajte priamo od apríla do júla, 2–3 cm hlboko.",
     "location": "Slnko alebo polotieň, výživná pôda.",
     "care": "Vyjednoťte na 25–35 cm a pravidelne zalievajte.",
     "harvest": "Odoberajte vonkajšie listy, srdiečko nechajte rásť."
   },
   "melon": {
     "title": "Ako pestovať melón",
-    "sowing": "Predpestujte v apríli v teple.",
+    "seedStarting": "Apríl v teplom interiéri, 2–3 cm hlboko.",
     "planting": "Po mrazoch vysaďte 80–120 cm od seba podľa odrody.",
     "location": "Veľmi teplé slnečné miesto.",
     "care": "Zalievajte ku koreňom, zabezpečte opelenie.",
@@ -168,14 +174,14 @@
   },
   "carrot": {
     "title": "Ako pestovať mrkvu",
-    "sowing": "Vysievajte priamo od marca do júna, 1–2 cm hlboko.",
+    "directSowing": "Vysievajte priamo od marca do júna, 1–2 cm hlboko.",
     "location": "Slnečné miesto s hlbokou pôdou bez kameňov.",
     "care": "Vyjednoťte na 3–5 cm, udržujte vlahu pri klíčení.",
     "harvest": "Zbierajte podľa veľkosti a odrody."
   },
   "pepper": {
     "title": "Ako pestovať papriku",
-    "sowing": "Predpestujte vo februári až marci v teple.",
+    "seedStarting": "Február až marec v teplom interiéri, 0,5–1 cm hlboko.",
     "planting": "Po mrazoch vysaďte 40–50 cm od seba.",
     "location": "Teplé, slnečné a chránené miesto.",
     "care": "Pravidelne zalievajte a podľa potreby podoprite.",
@@ -183,29 +189,30 @@
   },
   "parsnip": {
     "title": "Ako pestovať paštrnák",
-    "sowing": "Čerstvé semená vysievajte priamo v marci až apríli, 1–2 cm hlboko.",
+    "directSowing": "Čerstvé semená vysievajte priamo v marci až apríli, 1–2 cm hlboko.",
     "location": "Slnečné miesto s hlbokou kyprou pôdou.",
     "care": "Udržujte vlahu pri pomalom klíčení, vyjednoťte na 10 cm.",
     "harvest": "Korene zbierajte od jesene, aj po miernych mrazoch."
   },
   "pattypan": {
     "title": "Ako pestovať patizón",
-    "sowing": "Predpestujte v apríli alebo vysejte po mrazoch v máji.",
-    "planting": "Vysaďte 80–100 cm od seba.",
+    "seedStarting": "Apríl v interiéri do samostatných nádob, 2–3 cm hlboko.",
+    "directSowing": "Od polovice mája po mrazoch do zohriatej pôdy, 2–3 cm hlboko.",
+    "planting": "Po posledných mrazoch. Vysaďte 80–100 cm od seba.",
     "location": "Slnečné miesto s výživnou pôdou.",
     "care": "Zalievajte ku koreňom a mulčujte.",
     "harvest": "Zbierajte mladé plody pravidelne."
   },
   "parsley": {
     "title": "Ako pestovať petržlen",
-    "sowing": "Vysievajte priamo v marci až apríli, plytko.",
+    "directSowing": "Marec až apríl priamo do záhona, 0,5–1 cm hlboko.",
     "location": "Slnko alebo polotieň, kyprá pôda.",
     "care": "Udržujte vlahu počas pomalého klíčenia; koreňové odrody vyjednoťte.",
     "harvest": "Vňať zbierajte priebežne, korene na jeseň."
   },
   "leek": {
     "title": "Ako pestovať pór",
-    "sowing": "Predpestujte vo februári až apríli podľa odrody.",
+    "seedStarting": "Február až apríl pod krytom podľa odrody, 1 cm hlboko.",
     "planting": "Vysaďte 10–15 cm od seba do hlbších jamiek.",
     "location": "Slnečné miesto s výživnou pôdou.",
     "care": "Zalievajte a postupne prihŕňajte pôdu k stonkám.",
@@ -213,14 +220,15 @@
   },
   "radish": {
     "title": "Ako pestovať reďkovku",
-    "sowing": "Vysievajte priamo na jar a koncom leta, 1–2 cm hlboko.",
+    "directSowing": "Vysievajte priamo na jar a koncom leta, 1–2 cm hlboko.",
     "location": "Slnko alebo ľahký polotieň.",
     "care": "Vyjednoťte na 3–5 cm, rovnomerne zalievajte.",
     "harvest": "Zbierajte mladé buľvičky pred drevnatením."
   },
   "lettuce": {
     "title": "Ako pestovať šalát",
-    "sowing": "Vysievajte plytko od jari, postupne podľa odrody.",
+    "seedStarting": "Február až apríl pod krytom, semená len jemne zasypte.",
+    "directSowing": "Marec až september podľa odrody, semená len jemne zasypte.",
     "planting": "Hlávkové odrody vysaďte 25–30 cm od seba.",
     "location": "Slnko, v lete aj polotieň.",
     "care": "Pravidelne zalievajte a chráňte pred slimákmi.",
@@ -228,7 +236,7 @@
   },
   "asparagus": {
     "title": "Ako pestovať špargľu",
-    "sowing": "Semená predpestujte na jar; jednoduchšie je začať koreňovými korunami.",
+    "seedStarting": "Marec až apríl v nádobách, 1–2 cm hlboko. Jednoduchšia je výsadba koreňových korún.",
     "planting": "Koruny vysaďte na jar 30–40 cm od seba.",
     "location": "Trvalé slnečné miesto s hlbokou priepustnou pôdou.",
     "care": "Nechajte vňať po zbere rásť a na jeseň odumrieť.",
@@ -236,30 +244,32 @@
   },
   "spinach": {
     "title": "Ako pestovať špenát",
-    "sowing": "Vysievajte priamo v marci až apríli alebo koncom leta, 1–2 cm hlboko.",
+    "directSowing": "Vysievajte priamo v marci až apríli alebo koncom leta, 1–2 cm hlboko.",
     "location": "Slnko alebo polotieň, vlhká pôda.",
     "care": "Vyjednoťte na 5–10 cm a pravidelne zalievajte.",
     "harvest": "Zbierajte listy pred vybiehaním do kvetu."
   },
   "pumpkin": {
     "title": "Ako pestovať tekvicu",
-    "sowing": "Predpestujte v apríli alebo vysejte v máji po mrazoch.",
-    "planting": "Nechajte 1–2 m alebo viac podľa vzrastu odrody.",
+    "seedStarting": "Apríl v interiéri do samostatných nádob, 2–3 cm hlboko.",
+    "directSowing": "Od polovice mája po mrazoch do zohriatej pôdy, 2–3 cm hlboko.",
+    "planting": "Po posledných mrazoch. Nechajte 1–2 m alebo viac podľa vzrastu odrody.",
     "location": "Slnečné miesto s pôdou bohatou na kompost.",
     "care": "Zalievajte ku koreňom a mulčujte.",
     "harvest": "Zimné tekvice zbierajte zrelé pred mrazom, so stopkou."
   },
   "cucumber": {
     "title": "Ako pestovať uhorky",
-    "sowing": "Predpestujte v apríli alebo vysejte v máji po mrazoch.",
-    "planting": "Vysaďte 30–50 cm od seba podľa spôsobu pestovania.",
+    "seedStarting": "Apríl v interiéri do samostatných nádob, 2–3 cm hlboko.",
+    "directSowing": "Od polovice mája po mrazoch do zohriatej pôdy, 2–3 cm hlboko.",
+    "planting": "Po posledných mrazoch. Vysaďte 30–50 cm od seba podľa spôsobu pestovania.",
     "location": "Teplé slnečné miesto s výživnou pôdou.",
     "care": "Pravidelne zalievajte ku koreňom, môžete použiť oporu.",
     "harvest": "Plody zbierajte často, kým sú mladé."
   },
   "celery": {
     "title": "Ako pestovať zeler",
-    "sowing": "Predpestujte vo februári až marci, semená len jemne pritlačte k povrchu.",
+    "seedStarting": "Február až marec v interiéri. Semená pritlačte na povrch, potrebujú svetlo.",
     "planting": "V máji vysaďte 30–40 cm od seba, srdiečko nezahrňte.",
     "location": "Výživná pôda s dostatkom vlahy.",
     "care": "Pravidelne zalievajte a mulčujte.",

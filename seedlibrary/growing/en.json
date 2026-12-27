@@ -1,7 +1,7 @@
 {
   "tomato": {
     "title": "How to grow tomatoes",
-    "sowing": "February to March, 0.5–1 cm deep. Ideal germination temperature is 22–25 °C.",
+    "seedStarting": "Indoors in February–March, 0.5–1 cm deep. Ideal germination temperature 22–25 °C.",
     "planting": "Plant outdoors after the last frost, usually in mid-May. Space 50–70 cm apart depending on variety.",
     "location": "A sunny, warm spot with fertile, well-drained soil.",
     "care": "Water regularly at the roots. Indeterminate varieties need support and removal of side shoots.",
@@ -9,7 +9,7 @@
   },
   "artichoke": {
     "title": "How to grow artichokes",
-    "sowing": "Start indoors in February–March.",
+    "seedStarting": "Indoors in February–March, 1–2 cm deep.",
     "planting": "Plant out in May, 80–100 cm apart.",
     "location": "Sunny, sheltered spot with fertile soil.",
     "care": "Water and protect from winter frost.",
@@ -17,7 +17,7 @@
   },
   "basil": {
     "title": "How to grow basil",
-    "sowing": "Sow shallowly indoors in March–April.",
+    "seedStarting": "Indoors in March–April, barely cover the seeds.",
     "planting": "Plant out after frost, 20–30 cm apart.",
     "location": "Warm, sunny spot.",
     "care": "Pinch tips and water regularly.",
@@ -25,7 +25,7 @@
   },
   "eggplant": {
     "title": "How to grow eggplants",
-    "sowing": "Start indoors in warmth in February–March.",
+    "seedStarting": "Indoors in warmth in February–March, 0.5–1 cm deep.",
     "planting": "Plant out after frost, 50–60 cm apart.",
     "location": "Very warm, sunny, sheltered spot.",
     "care": "Keep evenly moist and support if needed.",
@@ -33,7 +33,7 @@
   },
   "sweetPotato": {
     "title": "How to grow sweet potatoes",
-    "sowing": "Prepare rooted slips from tubers in spring.",
+    "propagation": "Prepare rooted slips from tubers in spring.",
     "planting": "Plant in warm soil in late May, 30–40 cm apart.",
     "location": "Sunny spot with loose soil.",
     "care": "Water especially while establishing.",
@@ -41,14 +41,14 @@
   },
   "broadBean": {
     "title": "How to grow broad beans",
-    "sowing": "Direct sow in March–April, 5 cm deep and 15–20 cm apart.",
+    "directSowing": "Direct sow in March–April, 5 cm deep and 15–20 cm apart.",
     "location": "Sunny spot with moisture-retentive soil.",
     "care": "Water during flowering and support tall plants.",
     "harvest": "Pick young beans from filled pods."
   },
   "broccoli": {
     "title": "How to grow broccoli",
-    "sowing": "Start from March, or in summer for autumn crops.",
+    "seedStarting": "Under cover in March–April, or June–July for autumn harvest, 1 cm deep.",
     "planting": "Plant 40–50 cm apart.",
     "location": "Sunny spot with fertile soil.",
     "care": "Water regularly and protect with insect mesh.",
@@ -63,58 +63,61 @@
   },
   "onion": {
     "title": "How to grow onions",
-    "sowing": "Sow seeds in March–April.",
-    "planting": "Plant sets in spring, 8–10 cm apart.",
+    "seedStarting": "Indoors in February–March, 1 cm deep.",
+    "directSowing": "Directly outdoors in March–April, 1–2 cm deep.",
+    "planting": "Plant sets in spring or transplant seedlings in April, 8–10 cm apart.",
     "location": "Sunny, loose soil.",
     "care": "Keep weed-free and reduce watering near maturity.",
     "harvest": "Harvest after tops naturally fall over."
   },
   "zucchini": {
     "title": "How to grow zucchini",
-    "sowing": "Start indoors in April or sow after frost in May.",
-    "planting": "Allow about 80–100 cm between plants.",
+    "seedStarting": "Indoors in individual pots in April, 2–3 cm deep.",
+    "directSowing": "Outdoors from mid-May after frost, in warm soil, 2–3 cm deep.",
+    "planting": "After the last frost. Allow about 80–100 cm between plants.",
     "location": "Sunny spot with compost-enriched soil.",
     "care": "Water at the roots and mulch.",
     "harvest": "Pick young fruits regularly."
   },
   "beet": {
     "title": "How to grow beetroot",
-    "sowing": "Direct sow April–June, 2–3 cm deep.",
+    "directSowing": "Direct sow April–June, 2–3 cm deep.",
     "location": "Sunny spot with loose soil.",
     "care": "Thin to 8–10 cm and keep moist.",
     "harvest": "Harvest roots at the desired size."
   },
   "blackRadish": {
     "title": "How to grow black radishes",
-    "sowing": "Sow winter varieties in July–August, 1–2 cm deep.",
+    "directSowing": "Sow winter varieties in July–August, 1–2 cm deep.",
     "location": "Sunny spot with deep, loose soil.",
     "care": "Thin to 10–15 cm and water evenly.",
     "harvest": "Harvest in autumn before hard frost."
   },
   "bean": {
     "title": "How to grow beans",
-    "sowing": "Sow after frost in May into warm soil, 3–5 cm deep.",
+    "directSowing": "Sow after frost in May into warm soil, 3–5 cm deep.",
     "location": "Sunny spot with well-drained soil.",
     "care": "Support climbing varieties and water during flowering.",
     "harvest": "Pick young pods or mature dry beans according to variety."
   },
   "fennel": {
     "title": "How to grow fennel",
-    "sowing": "Sow bulb fennel according to variety, often in June–July.",
+    "directSowing": "Sow bulb fennel outdoors in June–July depending on variety, 1–2 cm deep.",
     "location": "Sunny spot with fertile soil.",
     "care": "Thin to 20–30 cm and water regularly.",
     "harvest": "Harvest bulbs before bolting."
   },
   "pea": {
     "title": "How to grow peas",
-    "sowing": "Direct sow March–April, 3–5 cm deep.",
+    "directSowing": "Direct sow March–April, 3–5 cm deep.",
     "location": "Sunny spot with well-drained soil.",
     "care": "Support taller varieties and water during flowering.",
     "harvest": "Pick pods according to variety."
   },
   "kohlrabi": {
     "title": "How to grow kohlrabi",
-    "sowing": "Start indoors February–March or sow successively in spring.",
+    "seedStarting": "Under cover in February–March, 1 cm deep.",
+    "directSowing": "Outdoors in April–July depending on variety, 1 cm deep.",
     "planting": "Plant 25–30 cm apart, not too deep.",
     "location": "Sunny spot with fertile soil.",
     "care": "Keep evenly moist.",
@@ -122,7 +125,7 @@
   },
   "cabbage": {
     "title": "How to grow cabbage",
-    "sowing": "Start February–April according to variety.",
+    "seedStarting": "Under cover in February–April depending on variety, 1 cm deep.",
     "planting": "Plant 40–60 cm apart.",
     "location": "Sunny spot with fertile soil.",
     "care": "Water and protect with insect mesh.",
@@ -130,7 +133,7 @@
   },
   "cauliflower": {
     "title": "How to grow cauliflower",
-    "sowing": "Start in spring or summer according to variety.",
+    "seedStarting": "Under cover in February–April for early varieties, May–June for autumn varieties, 1 cm deep.",
     "planting": "Plant 45–60 cm apart.",
     "location": "Sunny spot with fertile soil.",
     "care": "Keep consistently moist and protect from pests.",
@@ -138,29 +141,32 @@
   },
   "kale": {
     "title": "How to grow kale",
-    "sowing": "Sow in spring to early summer.",
+    "seedStarting": "Under cover in March–May depending on variety, 1 cm deep.",
+    "directSowing": "Outdoors in April–June depending on variety, 1 cm deep.",
     "planting": "Plant 40–60 cm apart.",
     "location": "Sun or partial shade, fertile soil.",
     "care": "Water and protect with insect mesh.",
-    "harvest": "Pick outer leaves progressively."
+    "harvest": "Harvest leafy kale from the bottom, or Savoy cabbage once heads form."
   },
   "corn": {
     "title": "How to grow corn",
-    "sowing": "Sow in warm soil in May, 3–5 cm deep.",
+    "seedStarting": "In individual pots in late April, 2–3 cm deep.",
+    "directSowing": "Sow in warm soil in May, 3–5 cm deep.",
+    "planting": "Transplant seedlings after frost, 25–35 cm apart.",
     "location": "Sunny spot with fertile soil.",
     "care": "Grow in blocks for pollination and water during flowering.",
     "harvest": "Harvest sweetcorn at the milky stage, dry types when mature."
   },
   "chard": {
     "title": "How to grow chard",
-    "sowing": "Direct sow April–July, 2–3 cm deep.",
+    "directSowing": "Direct sow April–July, 2–3 cm deep.",
     "location": "Sun or partial shade, fertile soil.",
     "care": "Thin to 25–35 cm and water regularly.",
     "harvest": "Pick outer leaves, leaving the centre growing."
   },
   "melon": {
     "title": "How to grow melons",
-    "sowing": "Start indoors in warmth in April.",
+    "seedStarting": "Indoors in warmth in April, 2–3 cm deep.",
     "planting": "Plant after frost, 80–120 cm apart according to variety.",
     "location": "Very warm, sunny spot.",
     "care": "Water at the roots and ensure pollination.",
@@ -168,14 +174,14 @@
   },
   "carrot": {
     "title": "How to grow carrots",
-    "sowing": "Direct sow March–June, 1–2 cm deep.",
+    "directSowing": "Direct sow March–June, 1–2 cm deep.",
     "location": "Sunny spot with deep, stone-free soil.",
     "care": "Thin to 3–5 cm and keep moist during germination.",
     "harvest": "Harvest according to size and variety."
   },
   "pepper": {
     "title": "How to grow peppers",
-    "sowing": "Start indoors in warmth in February–March.",
+    "seedStarting": "Indoors in warmth in February–March, 0.5–1 cm deep.",
     "planting": "Plant after frost, 40–50 cm apart.",
     "location": "Warm, sunny, sheltered spot.",
     "care": "Water regularly and support if needed.",
@@ -183,29 +189,30 @@
   },
   "parsnip": {
     "title": "How to grow parsnips",
-    "sowing": "Direct sow fresh seed March–April, 1–2 cm deep.",
+    "directSowing": "Direct sow fresh seed March–April, 1–2 cm deep.",
     "location": "Sunny spot with deep, loose soil.",
     "care": "Keep moist during slow germination and thin to 10 cm.",
     "harvest": "Harvest roots from autumn, including after light frost."
   },
   "pattypan": {
     "title": "How to grow pattypan squash",
-    "sowing": "Start in April or sow after frost in May.",
-    "planting": "Plant 80–100 cm apart.",
+    "seedStarting": "Indoors in individual pots in April, 2–3 cm deep.",
+    "directSowing": "Outdoors from mid-May after frost, in warm soil, 2–3 cm deep.",
+    "planting": "After the last frost. Plant 80–100 cm apart.",
     "location": "Sunny spot with fertile soil.",
     "care": "Water at the roots and mulch.",
     "harvest": "Pick young fruits regularly."
   },
   "parsley": {
     "title": "How to grow parsley",
-    "sowing": "Direct sow shallowly in March–April.",
+    "directSowing": "Directly outdoors in March–April, 0.5–1 cm deep.",
     "location": "Sun or partial shade, loose soil.",
     "care": "Keep moist during slow germination; thin root varieties.",
     "harvest": "Pick leaves as needed and harvest roots in autumn."
   },
   "leek": {
     "title": "How to grow leeks",
-    "sowing": "Start February–April according to variety.",
+    "seedStarting": "Under cover in February–April depending on variety, 1 cm deep.",
     "planting": "Plant 10–15 cm apart in deep holes.",
     "location": "Sunny spot with fertile soil.",
     "care": "Water and gradually earth up stems.",
@@ -213,14 +220,15 @@
   },
   "radish": {
     "title": "How to grow radishes",
-    "sowing": "Direct sow in spring and late summer, 1–2 cm deep.",
+    "directSowing": "Direct sow in spring and late summer, 1–2 cm deep.",
     "location": "Sun or light partial shade.",
     "care": "Thin to 3–5 cm and water evenly.",
     "harvest": "Harvest young roots before they become woody."
   },
   "lettuce": {
     "title": "How to grow lettuce",
-    "sowing": "Sow shallowly from spring in succession according to variety.",
+    "seedStarting": "Under cover in February–April, barely cover the seeds.",
+    "directSowing": "Outdoors in March–September depending on variety, barely cover seeds.",
     "planting": "Plant heading varieties 25–30 cm apart.",
     "location": "Sun, or partial shade in summer.",
     "care": "Water regularly and protect from slugs.",
@@ -228,7 +236,7 @@
   },
   "asparagus": {
     "title": "How to grow asparagus",
-    "sowing": "Start seed in spring; planting crowns is easier.",
+    "seedStarting": "In pots in March–April, 1–2 cm deep. Planting crowns is easier.",
     "planting": "Plant crowns in spring, 30–40 cm apart.",
     "location": "Permanent sunny spot with deep, well-drained soil.",
     "care": "Let foliage grow after harvest and die back in autumn.",
@@ -236,30 +244,32 @@
   },
   "spinach": {
     "title": "How to grow spinach",
-    "sowing": "Direct sow March–April or in late summer, 1–2 cm deep.",
+    "directSowing": "Direct sow March–April or in late summer, 1–2 cm deep.",
     "location": "Sun or partial shade, moist soil.",
     "care": "Thin to 5–10 cm and water regularly.",
     "harvest": "Pick leaves before bolting."
   },
   "pumpkin": {
     "title": "How to grow pumpkins",
-    "sowing": "Start in April or sow after frost in May.",
-    "planting": "Allow 1–2 m or more according to variety.",
+    "seedStarting": "Indoors in individual pots in April, 2–3 cm deep.",
+    "directSowing": "Outdoors from mid-May after frost, in warm soil, 2–3 cm deep.",
+    "planting": "After the last frost. Allow 1–2 m or more according to variety.",
     "location": "Sunny spot with compost-rich soil.",
     "care": "Water at the roots and mulch.",
     "harvest": "Harvest mature winter squash before frost, with stems attached."
   },
   "cucumber": {
     "title": "How to grow cucumbers",
-    "sowing": "Start in April or sow after frost in May.",
-    "planting": "Plant 30–50 cm apart depending on growing method.",
+    "seedStarting": "Indoors in individual pots in April, 2–3 cm deep.",
+    "directSowing": "Outdoors from mid-May after frost, in warm soil, 2–3 cm deep.",
+    "planting": "After the last frost. Plant 30–50 cm apart depending on growing method.",
     "location": "Warm, sunny spot with fertile soil.",
     "care": "Water regularly at the roots; use a support if desired.",
     "harvest": "Pick fruits frequently while young."
   },
   "celery": {
     "title": "How to grow celery",
-    "sowing": "Start February–March, pressing seeds lightly onto the surface.",
+    "seedStarting": "Indoors in February–March. Press seeds onto the surface; they need light.",
     "planting": "Plant in May, 30–40 cm apart, keeping the crown exposed.",
     "location": "Fertile, moisture-retentive soil.",
     "care": "Water regularly and mulch.",
