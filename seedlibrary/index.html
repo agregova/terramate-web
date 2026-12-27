@@ -236,9 +236,9 @@
     );
 
     const translations = {
-      sk: { labels: ['🌾 Rok zberu','🌱 Pôvod','🌿 Priamy výsev','🪴 Predpestovanie'], yes:'Áno', no:'Nie', add:'Pridať do Seed Mate', play:'Seed Mate na Google Play', web:'Seed Mate na TerraMate.app', fields:['Predpestovanie','Priamy výsev','Rozmnožovanie','Výsadba','Stanovište','Starostlivosť','Zber'], note:'Termíny sú orientačné pre strednú Európu.', title:'Seed Mate – Karta semienok' },
-      cs: { labels: ['🌾 Rok sklizně','🌱 Původ','🌿 Přímý výsev','🪴 Předpěstování'], yes:'Ano', no:'Ne', add:'Přidat do Seed Mate', play:'Seed Mate na Google Play', web:'Seed Mate na TerraMate.app', fields:['Předpěstování','Přímý výsev','Množení','Výsadba','Stanoviště','Péče','Sklizeň'], note:'Termíny jsou orientační pro střední Evropu.', title:'Seed Mate – Karta semínek' },
-      en: { labels: ['🌾 Harvest year','🌱 Origin','🌿 Direct sowing','🪴 Starting indoors'], yes:'Yes', no:'No', add:'Add to Seed Mate', play:'Seed Mate on Google Play', web:'Seed Mate on TerraMate.app', fields:['Starting indoors or under cover','Direct sowing','Propagation','Planting','Location','Care','Harvest'], note:'Dates are approximate for Central Europe.', title:'Seed Mate – Seed card' }
+      sk: { labels: ['🌾 Rok zberu','🌱 Pôvod','🌿 Priamy výsev','🪴 Predpestovanie'], yes:'Áno', no:'Nie', add:'Pridať do Seed Mate', play:'Seed Mate na Google Play', web:'Seed Mate na TerraMate.app', fields:['Predpestovanie','Priamy výsev','Rozmnožovanie','Výsadba priesad','Výsadba','Stanovište','Starostlivosť','Zber','Semenárenie'], note:'Termíny sú orientačné pre strednú Európu. Na zachovanie odrody používajte nehybridné osivo; potomstvo F1 nemusí zachovať vlastnosti rodičov.', title:'Seed Mate – Karta semienok' },
+      cs: { labels: ['🌾 Rok sklizně','🌱 Původ','🌿 Přímý výsev','🪴 Předpěstování'], yes:'Ano', no:'Ne', add:'Přidat do Seed Mate', play:'Seed Mate na Google Play', web:'Seed Mate na TerraMate.app', fields:['Předpěstování','Přímý výsev','Množení','Výsadba sazenic','Výsadba','Stanoviště','Péče','Sklizeň','Semenaření'], note:'Termíny jsou orientační pro střední Evropu. Pro zachování odrůdy používejte nehybridní osivo; potomstvo F1 nemusí zachovat vlastnosti rodičů.', title:'Seed Mate – Karta semínek' },
+      en: { labels: ['🌾 Harvest year','🌱 Origin','🌿 Direct sowing','🪴 Starting indoors'], yes:'Yes', no:'No', add:'Add to Seed Mate', play:'Seed Mate on Google Play', web:'Seed Mate on TerraMate.app', fields:['Starting indoors or under cover','Direct sowing','Propagation','Transplanting seedlings','Planting','Location','Care','Harvest','Seed saving'], note:'Dates are approximate for Central Europe. Use open-pollinated varieties to preserve traits; offspring of F1 hybrids may not breed true.', title:'Seed Mate – Seed card' }
     };
     const normalize = value => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim().toLowerCase();
     const plantIdPromise = fetch('./plants.json').then(response => {
@@ -314,7 +314,7 @@
         const plantId = await plantIdPromise;
         if (!plantId || current !== revision) return;
         if (!cache.has(lang)) {
-          const response = await fetch('./growing/' + lang + '.json');
+          const response = await fetch('./growing/' + lang + '.json', {cache:'no-cache'});
           if (!response.ok) throw new Error('Guide unavailable');
           cache.set(lang, await response.json());
         }
@@ -324,7 +324,7 @@
         const heading = document.createElement('h2');
         heading.textContent = guide.title;
         section.append(heading);
-        ['seedStarting','directSowing','propagation','planting','location','care','harvest'].forEach((key,i) => {
+        ['seedStarting','directSowing','propagation','transplanting','planting','location','care','harvest','seedSaving'].forEach((key,i) => {
           if (!guide[key]) return;
           const paragraph = document.createElement('p');
           const strong = document.createElement('strong');

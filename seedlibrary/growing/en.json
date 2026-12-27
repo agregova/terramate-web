@@ -2,64 +2,72 @@
   "tomato": {
     "title": "How to grow tomatoes",
     "seedStarting": "Indoors in February–March, 0.5–1 cm deep. Ideal germination temperature 22–25 °C.",
-    "planting": "Plant outdoors after the last frost, usually in mid-May. Space 50–70 cm apart depending on variety.",
     "location": "A sunny, warm spot with fertile, well-drained soil.",
     "care": "Water regularly at the roots. Indeterminate varieties need support and removal of side shoots.",
-    "harvest": "Usually from July until the first frost."
+    "harvest": "Usually from July until the first frost.",
+    "seedSaving": "Extract seeds from fully ripe healthy fruits, ferment briefly, rinse and dry. Isolate varieties to maintain purity.",
+    "transplanting": "Plant outdoors after the last frost, usually in mid-May. Space 50–70 cm apart depending on variety."
   },
   "artichoke": {
     "title": "How to grow artichokes",
     "seedStarting": "Indoors in February–March, 1–2 cm deep.",
-    "planting": "Plant out in May, 80–100 cm apart.",
     "location": "Sunny, sheltered spot with fertile soil.",
     "care": "Water and protect from winter frost.",
-    "harvest": "Harvest unopened flower buds in summer."
+    "harvest": "Harvest unopened flower buds in summer.",
+    "seedSaving": "Allow some flower heads to bloom and dry. Collect mature seeds from dry heads; isolate varieties.",
+    "transplanting": "Plant out in May, 80–100 cm apart."
   },
   "basil": {
     "title": "How to grow basil",
     "seedStarting": "Indoors in March–April, barely cover the seeds.",
-    "planting": "Plant out after frost, 20–30 cm apart.",
     "location": "Warm, sunny spot.",
     "care": "Pinch tips and water regularly.",
-    "harvest": "Pick leaves throughout the season."
+    "harvest": "Pick leaves throughout the season.",
+    "seedSaving": "Let healthy plants flower. Shake seeds from dry brown flower spikes; basil varieties may cross.",
+    "transplanting": "Plant out after frost, 20–30 cm apart."
   },
   "eggplant": {
     "title": "How to grow eggplants",
     "seedStarting": "Indoors in warmth in February–March, 0.5–1 cm deep.",
-    "planting": "Plant out after frost, 50–60 cm apart.",
     "location": "Very warm, sunny, sheltered spot.",
     "care": "Keep evenly moist and support if needed.",
-    "harvest": "Pick glossy fruits before they become overripe."
+    "harvest": "Pick glossy fruits before they become overripe.",
+    "seedSaving": "Let seed fruits become overripe, change colour and soften. Extract, rinse and dry seeds; isolate varieties.",
+    "transplanting": "Plant out after frost, 50–60 cm apart."
   },
   "sweetPotato": {
     "title": "How to grow sweet potatoes",
     "propagation": "Prepare rooted slips from tubers in spring.",
-    "planting": "Plant in warm soil in late May, 30–40 cm apart.",
+    "planting": "Plant rooted slips in warm soil in late May, 30–40 cm apart.",
     "location": "Sunny spot with loose soil.",
     "care": "Water especially while establishing.",
-    "harvest": "Lift tubers before the first frost."
+    "harvest": "Lift tubers before the first frost.",
+    "seedSaving": "Keep healthy storage roots warm and frost-free for next season and grow slips in spring. This is vegetative propagation, not ordinary seed saving."
   },
   "broadBean": {
     "title": "How to grow broad beans",
     "directSowing": "Direct sow in March–April, 5 cm deep and 15–20 cm apart.",
     "location": "Sunny spot with moisture-retentive soil.",
     "care": "Water during flowering and support tall plants.",
-    "harvest": "Pick young beans from filled pods."
+    "harvest": "Pick young beans from filled pods.",
+    "seedSaving": "Let pods mature and dry on healthy plants. Broad beans cross via insects, so isolate varieties."
   },
   "broccoli": {
     "title": "How to grow broccoli",
     "seedStarting": "Under cover in March–April, or June–July for autumn harvest, 1 cm deep.",
-    "planting": "Plant 40–50 cm apart.",
     "location": "Sunny spot with fertile soil.",
     "care": "Water regularly and protect with insect mesh.",
-    "harvest": "Cut heads before flowering; harvest side shoots too."
+    "harvest": "Cut heads before flowering; harvest side shoots too.",
+    "seedSaving": "Let several healthy plants flower and ripen their pods. Isolate from other flowering Brassica oleracea crops.",
+    "transplanting": "Plant 40–50 cm apart."
   },
   "garlic": {
     "title": "How to grow garlic",
     "planting": "Plant cloves in autumn or spring according to variety, 10–15 cm apart.",
     "location": "Sunny, well-drained soil.",
     "care": "Keep weed-free and reduce watering before harvest.",
-    "harvest": "Lift when lower leaves yellow and cure in a dry place."
+    "harvest": "Lift when lower leaves yellow and cure in a dry place.",
+    "seedSaving": "Save healthy, well-cured bulbs for planting; separate cloves before planting. Garlic is normally propagated vegetatively."
   },
   "onion": {
     "title": "How to grow onions",
@@ -68,171 +76,193 @@
     "planting": "Plant sets in spring or transplant seedlings in April, 8–10 cm apart.",
     "location": "Sunny, loose soil.",
     "care": "Keep weed-free and reduce watering near maturity.",
-    "harvest": "Harvest after tops naturally fall over."
+    "harvest": "Harvest after tops naturally fall over.",
+    "seedSaving": "Onions are usually biennial. Overwinter healthy bulbs, replant in spring and collect black seeds from dry umbels. Isolate varieties."
   },
   "zucchini": {
     "title": "How to grow zucchini",
     "seedStarting": "Indoors in individual pots in April, 2–3 cm deep.",
     "directSowing": "Outdoors from mid-May after frost, in warm soil, 2–3 cm deep.",
-    "planting": "After the last frost. Allow about 80–100 cm between plants.",
     "location": "Sunny spot with compost-enriched soil.",
     "care": "Water at the roots and mulch.",
-    "harvest": "Pick young fruits regularly."
+    "harvest": "Pick young fruits regularly.",
+    "seedSaving": "Let seed fruits fully mature. Isolate from other varieties of the same species or hand-pollinate protected flowers. Never eat bitter fruits.",
+    "transplanting": "After the last frost. Allow about 80–100 cm between plants."
   },
   "beet": {
     "title": "How to grow beetroot",
     "directSowing": "Direct sow April–June, 2–3 cm deep.",
     "location": "Sunny spot with loose soil.",
     "care": "Thin to 8–10 cm and keep moist.",
-    "harvest": "Harvest roots at the desired size."
+    "harvest": "Harvest roots at the desired size.",
+    "seedSaving": "Overwinter healthy roots and replant in spring. Seeds mature in year two; isolate from other beetroot and chard."
   },
   "blackRadish": {
     "title": "How to grow black radishes",
     "directSowing": "Sow winter varieties in July–August, 1–2 cm deep.",
     "location": "Sunny spot with deep, loose soil.",
     "care": "Thin to 10–15 cm and water evenly.",
-    "harvest": "Harvest in autumn before hard frost."
+    "harvest": "Harvest in autumn before hard frost.",
+    "seedSaving": "Overwinter healthy roots of winter varieties and replant in spring. Collect dry pods; isolate from flowering radishes."
   },
   "bean": {
     "title": "How to grow beans",
     "directSowing": "Sow after frost in May into warm soil, 3–5 cm deep.",
     "location": "Sunny spot with well-drained soil.",
     "care": "Support climbing varieties and water during flowering.",
-    "harvest": "Pick young pods or mature dry beans according to variety."
+    "harvest": "Pick young pods or mature dry beans according to variety.",
+    "seedSaving": "Let pods fully mature and dry, shell the beans and finish drying. Grow varieties separately."
   },
   "fennel": {
     "title": "How to grow fennel",
     "directSowing": "Sow bulb fennel outdoors in June–July depending on variety, 1–2 cm deep.",
     "location": "Sunny spot with fertile soil.",
     "care": "Thin to 20–30 cm and water regularly.",
-    "harvest": "Harvest bulbs before bolting."
+    "harvest": "Harvest bulbs before bolting.",
+    "seedSaving": "Let selected plants flower and collect browning dry umbels. Isolate from other flowering fennel varieties."
   },
   "pea": {
     "title": "How to grow peas",
     "directSowing": "Direct sow March–April, 3–5 cm deep.",
     "location": "Sunny spot with well-drained soil.",
     "care": "Support taller varieties and water during flowering.",
-    "harvest": "Pick pods according to variety."
+    "harvest": "Pick pods according to variety.",
+    "seedSaving": "Let pods dry on healthy plants, shell and finish drying seeds. Grow varieties separately."
   },
   "kohlrabi": {
     "title": "How to grow kohlrabi",
     "seedStarting": "Under cover in February–March, 1 cm deep.",
     "directSowing": "Outdoors in April–July depending on variety, 1 cm deep.",
-    "planting": "Plant 25–30 cm apart, not too deep.",
     "location": "Sunny spot with fertile soil.",
     "care": "Keep evenly moist.",
-    "harvest": "Harvest young stems before they become woody."
+    "harvest": "Harvest young stems before they become woody.",
+    "seedSaving": "Overwinter healthy plants and let them flower in year two. Collect dry pods; isolate from other Brassica oleracea crops.",
+    "transplanting": "Plant 25–30 cm apart, not too deep."
   },
   "cabbage": {
     "title": "How to grow cabbage",
     "seedStarting": "Under cover in February–April depending on variety, 1 cm deep.",
-    "planting": "Plant 40–60 cm apart.",
     "location": "Sunny spot with fertile soil.",
     "care": "Water and protect with insect mesh.",
-    "harvest": "Harvest firm heads according to variety."
+    "harvest": "Harvest firm heads according to variety.",
+    "seedSaving": "Overwinter selected healthy heads and let them flower in year two. Collect dry pods; isolate from other Brassica oleracea crops.",
+    "transplanting": "Plant 40–60 cm apart."
   },
   "cauliflower": {
     "title": "How to grow cauliflower",
     "seedStarting": "Under cover in February–April for early varieties, May–June for autumn varieties, 1 cm deep.",
-    "planting": "Plant 45–60 cm apart.",
     "location": "Sunny spot with fertile soil.",
     "care": "Keep consistently moist and protect from pests.",
-    "harvest": "Harvest compact heads before they loosen."
+    "harvest": "Harvest compact heads before they loosen.",
+    "seedSaving": "Let healthy heads flower and ripen pods; some varieties need overwintering. Isolate from other Brassica oleracea crops.",
+    "transplanting": "Plant 45–60 cm apart."
   },
   "kale": {
     "title": "How to grow kale",
     "seedStarting": "Under cover in March–May depending on variety, 1 cm deep.",
     "directSowing": "Outdoors in April–June depending on variety, 1 cm deep.",
-    "planting": "Plant 40–60 cm apart.",
     "location": "Sun or partial shade, fertile soil.",
     "care": "Water and protect with insect mesh.",
-    "harvest": "Harvest leafy kale from the bottom, or Savoy cabbage once heads form."
+    "harvest": "Harvest leafy kale from the bottom, or Savoy cabbage once heads form.",
+    "seedSaving": "Overwinter several healthy plants and collect dry pods in year two. Isolate from other Brassica oleracea crops.",
+    "transplanting": "Plant 40–60 cm apart."
   },
   "corn": {
     "title": "How to grow corn",
     "seedStarting": "In individual pots in late April, 2–3 cm deep.",
     "directSowing": "Sow in warm soil in May, 3–5 cm deep.",
-    "planting": "Transplant seedlings after frost, 25–35 cm apart.",
     "location": "Sunny spot with fertile soil.",
     "care": "Grow in blocks for pollination and water during flowering.",
-    "harvest": "Harvest sweetcorn at the milky stage, dry types when mature."
+    "harvest": "Harvest sweetcorn at the milky stage, dry types when mature.",
+    "seedSaving": "Let seed ears fully mature and dry. Grow a large population and isolate from other wind-pollinated corn.",
+    "transplanting": "Transplant seedlings after frost, 25–35 cm apart."
   },
   "chard": {
     "title": "How to grow chard",
     "directSowing": "Direct sow April–July, 2–3 cm deep.",
     "location": "Sun or partial shade, fertile soil.",
     "care": "Thin to 25–35 cm and water regularly.",
-    "harvest": "Pick outer leaves, leaving the centre growing."
+    "harvest": "Pick outer leaves, leaving the centre growing.",
+    "seedSaving": "Overwinter healthy plants and collect mature dry seeds in year two. Isolate from beetroot and other chard varieties."
   },
   "melon": {
     "title": "How to grow melons",
     "seedStarting": "Indoors in warmth in April, 2–3 cm deep.",
-    "planting": "Plant after frost, 80–120 cm apart according to variety.",
     "location": "Very warm, sunny spot.",
     "care": "Water at the roots and ensure pollination.",
-    "harvest": "Judge ripeness using variety-specific signs."
+    "harvest": "Judge ripeness using variety-specific signs.",
+    "seedSaving": "Extract seeds from fully ripe fruits, rinse and dry. Isolate from varieties of the same species or control pollination.",
+    "transplanting": "Plant after frost, 80–120 cm apart according to variety."
   },
   "carrot": {
     "title": "How to grow carrots",
     "directSowing": "Direct sow March–June, 1–2 cm deep.",
     "location": "Sunny spot with deep, stone-free soil.",
     "care": "Thin to 3–5 cm and keep moist during germination.",
-    "harvest": "Harvest according to size and variety."
+    "harvest": "Harvest according to size and variety.",
+    "seedSaving": "Overwinter healthy roots and replant in spring. Collect dry umbels in year two; isolate from flowering wild carrots too."
   },
   "pepper": {
     "title": "How to grow peppers",
     "seedStarting": "Indoors in warmth in February–March, 0.5–1 cm deep.",
-    "planting": "Plant after frost, 40–50 cm apart.",
     "location": "Warm, sunny, sheltered spot.",
     "care": "Water regularly and support if needed.",
-    "harvest": "Pick green or fully coloured fruits."
+    "harvest": "Harvest fruits once they reach the typical size for the variety, or leave them to ripen fully and develop their mature colour.",
+    "seedSaving": "Let healthy seed fruits fully ripen and develop their mature colour on the plant. Extract and dry seeds. Isolate varieties of the same species, including hot peppers.",
+    "transplanting": "Plant after frost, 40–50 cm apart."
   },
   "parsnip": {
     "title": "How to grow parsnips",
     "directSowing": "Direct sow fresh seed March–April, 1–2 cm deep.",
     "location": "Sunny spot with deep, loose soil.",
     "care": "Keep moist during slow germination and thin to 10 cm.",
-    "harvest": "Harvest roots from autumn, including after light frost."
+    "harvest": "Harvest roots from autumn, including after light frost.",
+    "seedSaving": "Overwinter healthy roots and collect dry umbels in year two. Isolate from wild parsnip; wear gloves when handling foliage."
   },
   "pattypan": {
     "title": "How to grow pattypan squash",
     "seedStarting": "Indoors in individual pots in April, 2–3 cm deep.",
     "directSowing": "Outdoors from mid-May after frost, in warm soil, 2–3 cm deep.",
-    "planting": "After the last frost. Plant 80–100 cm apart.",
     "location": "Sunny spot with fertile soil.",
     "care": "Water at the roots and mulch.",
-    "harvest": "Pick young fruits regularly."
+    "harvest": "Pick young fruits regularly.",
+    "seedSaving": "Let seed fruits fully mature. Isolate from varieties of the same species or hand-pollinate protected flowers. Never eat bitter fruits.",
+    "transplanting": "After the last frost. Plant 80–100 cm apart."
   },
   "parsley": {
     "title": "How to grow parsley",
     "directSowing": "Directly outdoors in March–April, 0.5–1 cm deep.",
     "location": "Sun or partial shade, loose soil.",
     "care": "Keep moist during slow germination; thin root varieties.",
-    "harvest": "Pick leaves as needed and harvest roots in autumn."
+    "harvest": "Pick leaves as needed and harvest roots in autumn.",
+    "seedSaving": "Overwinter healthy plants and collect dry umbels in year two. Root and leaf parsley can cross."
   },
   "leek": {
     "title": "How to grow leeks",
     "seedStarting": "Under cover in February–April depending on variety, 1 cm deep.",
-    "planting": "Plant 10–15 cm apart in deep holes.",
     "location": "Sunny spot with fertile soil.",
     "care": "Water and gradually earth up stems.",
-    "harvest": "Harvest from summer to winter according to variety."
+    "harvest": "Harvest from summer to winter according to variety.",
+    "seedSaving": "Overwinter healthy plants and let them flower in year two. Collect black seeds from dry umbels; isolate varieties.",
+    "transplanting": "Plant 10–15 cm apart in deep holes."
   },
   "radish": {
     "title": "How to grow radishes",
     "directSowing": "Direct sow in spring and late summer, 1–2 cm deep.",
     "location": "Sun or light partial shade.",
     "care": "Thin to 3–5 cm and water evenly.",
-    "harvest": "Harvest young roots before they become woody."
+    "harvest": "Harvest young roots before they become woody.",
+    "seedSaving": "Let selected healthy plants flower and ripen pods. Isolate from other radish varieties."
   },
   "lettuce": {
     "title": "How to grow lettuce",
     "seedStarting": "Under cover in February–April, barely cover the seeds.",
     "directSowing": "Outdoors in March–September depending on variety, barely cover seeds.",
-    "planting": "Plant heading varieties 25–30 cm apart.",
     "location": "Sun, or partial shade in summer.",
     "care": "Water regularly and protect from slugs.",
-    "harvest": "Pick leaves or whole heads before bolting."
+    "harvest": "Pick leaves or whole heads before bolting.",
+    "seedSaving": "Let healthy true-to-type plants flower. Collect ripe seeds as white fluff appears; separate varieties.",
+    "transplanting": "Plant heading varieties 25–30 cm apart."
   },
   "asparagus": {
     "title": "How to grow asparagus",
@@ -240,46 +270,52 @@
     "planting": "Plant crowns in spring, 30–40 cm apart.",
     "location": "Permanent sunny spot with deep, well-drained soil.",
     "care": "Let foliage grow after harvest and die back in autumn.",
-    "harvest": "Begin full harvest generally in the third year after planting."
+    "harvest": "Begin full harvest generally in the third year after planting.",
+    "seedSaving": "Let berries on female plants turn red, extract and dry seeds. Male plants are also needed; do not eat berries."
   },
   "spinach": {
     "title": "How to grow spinach",
     "directSowing": "Direct sow March–April or in late summer, 1–2 cm deep.",
     "location": "Sun or partial shade, moist soil.",
     "care": "Thin to 5–10 cm and water regularly.",
-    "harvest": "Pick leaves before bolting."
+    "harvest": "Pick leaves before bolting.",
+    "seedSaving": "Let several healthy plants flower and seeds mature and dry. Isolate from other varieties because spinach is wind-pollinated."
   },
   "pumpkin": {
     "title": "How to grow pumpkins",
     "seedStarting": "Indoors in individual pots in April, 2–3 cm deep.",
     "directSowing": "Outdoors from mid-May after frost, in warm soil, 2–3 cm deep.",
-    "planting": "After the last frost. Allow 1–2 m or more according to variety.",
     "location": "Sunny spot with compost-rich soil.",
     "care": "Water at the roots and mulch.",
-    "harvest": "Harvest mature winter squash before frost, with stems attached."
+    "harvest": "Harvest mature winter squash before frost, with stems attached.",
+    "seedSaving": "Extract and dry seeds from fully mature fruits. Isolate from varieties of the same species or control pollination. Never eat bitter fruits.",
+    "transplanting": "After the last frost. Allow 1–2 m or more according to variety."
   },
   "cucumber": {
     "title": "How to grow cucumbers",
     "seedStarting": "Indoors in individual pots in April, 2–3 cm deep.",
     "directSowing": "Outdoors from mid-May after frost, in warm soil, 2–3 cm deep.",
-    "planting": "After the last frost. Plant 30–50 cm apart depending on growing method.",
     "location": "Warm, sunny spot with fertile soil.",
     "care": "Water regularly at the roots; use a support if desired.",
-    "harvest": "Pick fruits frequently while young."
+    "harvest": "Pick fruits frequently while young.",
+    "seedSaving": "Let seed fruits become overripe and change colour. Extract, rinse and dry seeds. Isolate varieties or control pollination.",
+    "transplanting": "After the last frost. Plant 30–50 cm apart depending on growing method."
   },
   "celery": {
     "title": "How to grow celery",
     "seedStarting": "Indoors in February–March. Press seeds onto the surface; they need light.",
-    "planting": "Plant in May, 30–40 cm apart, keeping the crown exposed.",
     "location": "Fertile, moisture-retentive soil.",
     "care": "Water regularly and mulch.",
-    "harvest": "Pick stalks as needed or lift celeriac roots in autumn."
+    "harvest": "Pick stalks as needed or lift celeriac roots in autumn.",
+    "seedSaving": "Overwinter healthy plants frost-free and collect dry umbels in year two. Isolate from other celery and celeriac varieties.",
+    "transplanting": "Plant in May, 30–40 cm apart, keeping the crown exposed."
   },
   "potato": {
     "title": "How to grow potatoes",
     "planting": "Plant seed tubers in warmed soil in April–May, 30–35 cm apart.",
     "location": "Sunny spot with loose soil.",
     "care": "Earth up to prevent greening and water during dry spells.",
-    "harvest": "Lift early potatoes as needed and storage crops when mature."
+    "harvest": "Lift early potatoes as needed and storage crops when mature.",
+    "seedSaving": "Save certified or reliably healthy seed tubers and store cool, dark and frost-free. Tubers can carry disease; do not eat berries."
   }
 }
