@@ -110,12 +110,16 @@
     .growing-guide h2 { margin: 0 0 12px; font-size: 19px; color: #455a3b; }
     .growing-guide p { margin: 0 0 10px; }
     .growing-guide small { color: #777; }
+    .languages { display:flex; justify-content:flex-end; gap:10px; margin-bottom:12px; }
+    .languages button { width:auto; margin:0; padding:4px 6px; background:transparent; color:#777; font-size:12px; }
+    .languages button[aria-pressed="true"] { color:#455a3b; text-decoration:underline; }
   </style>
 </head>
 
 <body>
 
   <div class="card">
+    <nav class="languages" aria-label="Language"><button type="button" data-lang="sk">SK</button><button type="button" data-lang="cs">CZ</button><button type="button" data-lang="en">EN</button></nav>
     <h1 id="plant"></h1>
     <div class="variety" id="variety"></div>
 
@@ -227,39 +231,67 @@
       formatSowing(getValue('ss'), getValue('sm'))
     );
 
-    // Prototype: existing QR codes contain the plant name, not a stable ID.
-    const guides = {
-      tomato: {
-        title: 'Ako pestovať paradajky',
-        rows: [
-          ['Výsev', 'Február až marec, do hĺbky 0,5–1 cm. Ideálna teplota klíčenia je 22–25 °C.'],
-          ['Výsadba', 'Von po posledných mrazoch, spravidla v polovici mája. Rozstup 50–70 cm podľa odrody.'],
-          ['Stanovište', 'Slnečné, teplé miesto s výživnou a priepustnou pôdou.'],
-          ['Starostlivosť', 'Pravidelne zalievajte ku koreňom. Tyčkové odrody potrebujú oporu a vyštipovanie bočných výhonkov.'],
-          ['Zber', 'Spravidla od júla až do prvých mrazov.']
-        ],
-        note: 'Termíny sú orientačné pre strednú Európu.'
-      }
+    const translations = {
+      sk: { labels: ['🌾 Rok zberu','🌱 Pôvod','🌿 Priamy výsev','🪴 Predpestovanie'], yes:'Áno', no:'Nie', add:'Pridať do Seed Mate', play:'Seed Mate na Google Play', web:'Seed Mate na TerraMate.app', fields:['Výsev','Výsadba','Stanovište','Starostlivosť','Zber'], note:'Termíny sú orientačné pre strednú Európu.', title:'Seed Mate – Karta semienok' },
+      cs: { labels: ['🌾 Rok sklizně','🌱 Původ','🌿 Přímý výsev','🪴 Předpěstování'], yes:'Ano', no:'Ne', add:'Přidat do Seed Mate', play:'Seed Mate na Google Play', web:'Seed Mate na TerraMate.app', fields:['Výsev','Výsadba','Stanoviště','Péče','Sklizeň'], note:'Termíny jsou orientační pro střední Evropu.', title:'Seed Mate – Karta semínek' },
+      en: { labels: ['🌾 Harvest year','🌱 Origin','🌿 Direct sowing','🪴 Starting indoors'], yes:'Yes', no:'No', add:'Add to Seed Mate', play:'Seed Mate on Google Play', web:'Seed Mate on TerraMate.app', fields:['Sowing','Planting','Location','Care','Harvest'], note:'Dates are approximate for Central Europe.', title:'Seed Mate – Seed card' }
     };
-    const aliases = new Map([['paradajka', 'tomato'], ['rajčiak', 'tomato'], ['rajče', 'tomato'], ['tomato', 'tomato']]);
-    const guide = guides[aliases.get(plant.toLocaleLowerCase('sk'))];
-    if (guide) {
-      const section = document.getElementById('growingGuide');
-      const heading = document.createElement('h2');
-      heading.textContent = guide.title;
-      section.append(heading);
-      for (const [label, value] of guide.rows) {
-        const paragraph = document.createElement('p');
-        const strong = document.createElement('strong');
-        strong.textContent = label + ': ';
-        paragraph.append(strong, document.createTextNode(value));
-        section.append(paragraph);
+    const normalize = value => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim().toLowerCase();
+    const aliases = new Map(['paradajka','rajčiak','rajče','rajčata','tomato','tomatoes','paradajky','rajčiaky'].map(name => [normalize(name),'tomato']));
+    const plantId = aliases.get(normalize(plant));
+    let revision = 0;
+    const cache = new Map();
+    async function setLanguage(lang) {
+      const current = ++revision;
+      const t = translations[lang];
+      document.documentElement.lang = lang;
+      document.title = t.title;
+      document.querySelectorAll('.languages button').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.lang === lang)));
+      document.querySelectorAll('.row .label').forEach((label,i) => label.textContent = t.labels[i]);
+      document.getElementById('addButton').textContent = t.add;
+      document.getElementById('playStoreLink').textContent = t.play;
+      document.getElementById('websiteLink').textContent = t.web;
+      function sowing(value, months) {
+        if (value === '0') return t.no;
+        if (value !== '1') return '';
+        const names = (months || '').split(',').map(Number).filter(m => Number.isInteger(m) && m >= 1 && m <= 12).map(m => new Intl.DateTimeFormat(lang,{month:'short',timeZone:'UTC'}).format(new Date(Date.UTC(2026,m-1,1))));
+        return names.join(', ') || t.yes;
       }
-      const note = document.createElement('small');
-      note.textContent = guide.note;
-      section.append(note);
-      section.hidden = false;
+      showField('directRow','direct',sowing(getValue('ds'),getValue('dm')));
+      showField('startingRow','starting',sowing(getValue('ss'),getValue('sm')));
+      const section = document.getElementById('growingGuide');
+      section.hidden = true;
+      section.replaceChildren();
+      if (!plantId) return;
+      try {
+        if (!cache.has(lang)) {
+          const response = await fetch('./growing/' + lang + '.json');
+          if (!response.ok) throw new Error('Guide unavailable');
+          cache.set(lang, await response.json());
+        }
+        if (current !== revision) return;
+        const guide = cache.get(lang)[plantId];
+        if (!guide) return;
+        const heading = document.createElement('h2');
+        heading.textContent = guide.title;
+        section.append(heading);
+        ['sowing','planting','location','care','harvest'].forEach((key,i) => {
+          if (!guide[key]) return;
+          const paragraph = document.createElement('p');
+          const strong = document.createElement('strong');
+          strong.textContent = t.fields[i] + ': ';
+          paragraph.append(strong, document.createTextNode(guide[key]));
+          section.append(paragraph);
+        });
+        const note = document.createElement('small');
+        note.textContent = t.note;
+        section.append(note);
+        section.hidden = false;
+      } catch (error) { console.warn('Growing guide unavailable', error); }
     }
+    document.querySelectorAll('.languages button').forEach(button => button.addEventListener('click', () => setLanguage(button.dataset.lang)));
+    const preferred = (navigator.language || 'sk').split('-')[0].toLowerCase();
+    setLanguage(Object.hasOwn(translations, preferred) ? preferred : 'en');
 
     const isAndroid = /Android/i.test(navigator.userAgent);
     const addButton = document.getElementById('addButton');
