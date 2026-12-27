@@ -1,0 +1,231 @@
+{
+  "artichoke": [
+    "artichoke",
+    "Artičok",
+    "Artyčok",
+    "Artichoke"
+  ],
+  "basil": [
+    "basil",
+    "Bazalka",
+    "Basil"
+  ],
+  "eggplant": [
+    "eggplant",
+    "Baklažán",
+    "Lilek",
+    "Eggplant"
+  ],
+  "sweetPotato": [
+    "sweetPotato",
+    "Batát",
+    "Sweet potato"
+  ],
+  "broadBean": [
+    "broadBean",
+    "Bôb",
+    "Bob",
+    "Broad bean"
+  ],
+  "broccoli": [
+    "broccoli",
+    "Brokolica",
+    "Brokolice",
+    "Broccoli"
+  ],
+  "garlic": [
+    "garlic",
+    "Cesnak",
+    "Česnek",
+    "Garlic"
+  ],
+  "onion": [
+    "onion",
+    "Cibuľa",
+    "Cibule",
+    "Onion"
+  ],
+  "zucchini": [
+    "zucchini",
+    "Cuketa",
+    "Zucchini"
+  ],
+  "beet": [
+    "beet",
+    "Cvikla",
+    "Řepa",
+    "Beetroot",
+    "červená repa",
+    "červená řepa"
+  ],
+  "blackRadish": [
+    "blackRadish",
+    "Čierna reďkev",
+    "Černá ředkev",
+    "Black radish"
+  ],
+  "bean": [
+    "bean",
+    "Fazuľa – kríčková / ťahavá",
+    "Fazole – keřová / tyčková",
+    "Bean - bush / climbing",
+    "fazuľa",
+    "fazole",
+    "beans"
+  ],
+  "fennel": [
+    "fennel",
+    "Fenikel",
+    "Fenykl",
+    "Fennel"
+  ],
+  "pea": [
+    "pea",
+    "Hrach",
+    "Hrách",
+    "Pea"
+  ],
+  "kohlrabi": [
+    "kohlrabi",
+    "Kaleráb",
+    "Kedluben",
+    "Kohlrabi"
+  ],
+  "cabbage": [
+    "cabbage",
+    "Kapusta",
+    "Zelí",
+    "Cabbage"
+  ],
+  "cauliflower": [
+    "cauliflower",
+    "Karfiol",
+    "Květák",
+    "Cauliflower"
+  ],
+  "kale": [
+    "kale",
+    "Kel",
+    "Kadeřávek",
+    "Kale",
+    "listový kel"
+  ],
+  "corn": [
+    "corn",
+    "Kukurica",
+    "Kukuřice",
+    "Corn"
+  ],
+  "chard": [
+    "chard",
+    "Mangold",
+    "Chard"
+  ],
+  "melon": [
+    "melon",
+    "Melón",
+    "Meloun",
+    "Melon"
+  ],
+  "carrot": [
+    "carrot",
+    "Mrkva",
+    "Mrkev",
+    "Carrot"
+  ],
+  "pepper": [
+    "pepper",
+    "Paprika",
+    "Pepper"
+  ],
+  "tomato": [
+    "tomato",
+    "Paradajka/Rajčina",
+    "Paradajka",
+    "Rajče",
+    "Tomato",
+    "rajčiak",
+    "rajčina",
+    "rajčiny",
+    "paradajky",
+    "rajčiaky",
+    "rajčata",
+    "tomatoes"
+  ],
+  "parsnip": [
+    "parsnip",
+    "Paštrnák",
+    "Pastinák",
+    "Parsnip"
+  ],
+  "pattypan": [
+    "pattypan",
+    "Patizón",
+    "Patizon",
+    "Pattypan",
+    "pattypan squash"
+  ],
+  "parsley": [
+    "parsley",
+    "Petržlen",
+    "Petrželka",
+    "Parsley",
+    "petržel"
+  ],
+  "leek": [
+    "leek",
+    "Pór",
+    "Leek"
+  ],
+  "radish": [
+    "radish",
+    "Reďkovka",
+    "Ředkvička",
+    "Radish"
+  ],
+  "lettuce": [
+    "lettuce",
+    "Šalát",
+    "Salát",
+    "Lettuce"
+  ],
+  "asparagus": [
+    "asparagus",
+    "Špargľa",
+    "Chřest",
+    "Asparagus"
+  ],
+  "spinach": [
+    "spinach",
+    "Špenát",
+    "Spinach"
+  ],
+  "pumpkin": [
+    "pumpkin",
+    "Tekvica",
+    "Dýně",
+    "Pumpkin"
+  ],
+  "cucumber": [
+    "cucumber",
+    "Uhorka",
+    "Okurka",
+    "Cucumber"
+  ],
+  "celery": [
+    "celery",
+    "Zeler",
+    "Celer",
+    "Celery"
+  ],
+  "potato": [
+    "potato",
+    "Zemiaky",
+    "Zemiak",
+    "Brambor",
+    "Potato",
+    "zemiaky",
+    "brambory",
+    "potatoes"
+  ]
+}

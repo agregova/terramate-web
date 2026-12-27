@@ -237,8 +237,14 @@
       en: { labels: ['🌾 Harvest year','🌱 Origin','🌿 Direct sowing','🪴 Starting indoors'], yes:'Yes', no:'No', add:'Add to Seed Mate', play:'Seed Mate on Google Play', web:'Seed Mate on TerraMate.app', fields:['Sowing','Planting','Location','Care','Harvest'], note:'Dates are approximate for Central Europe.', title:'Seed Mate – Seed card' }
     };
     const normalize = value => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim().toLowerCase();
-    const aliases = new Map(['paradajka','rajčiak','rajče','rajčata','tomato','tomatoes','paradajky','rajčiaky'].map(name => [normalize(name),'tomato']));
-    const plantId = aliases.get(normalize(plant));
+    const plantIdPromise = fetch('./plants.json').then(response => {
+      if (!response.ok) throw new Error('Plant mapping unavailable');
+      return response.json();
+    }).then(plants => {
+      const aliases = new Map();
+      Object.entries(plants).forEach(([id, names]) => names.forEach(name => aliases.set(normalize(name), id)));
+      return aliases.get(normalize(plant));
+    }).catch(error => { console.warn(error); return undefined; });
     let revision = 0;
     const cache = new Map();
     async function setLanguage(lang) {
@@ -262,8 +268,9 @@
       const section = document.getElementById('growingGuide');
       section.hidden = true;
       section.replaceChildren();
-      if (!plantId) return;
       try {
+        const plantId = await plantIdPromise;
+        if (!plantId || current !== revision) return;
         if (!cache.has(lang)) {
           const response = await fetch('./growing/' + lang + '.json');
           if (!response.ok) throw new Error('Guide unavailable');
