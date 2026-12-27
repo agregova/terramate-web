@@ -113,7 +113,9 @@
     .languages { display:flex; justify-content:flex-end; gap:10px; margin-bottom:12px; }
     .languages button { width:auto; margin:0; padding:4px 6px; background:transparent; color:#777; font-size:12px; }
     .languages button[aria-pressed="true"] { color:#455a3b; text-decoration:underline; }
-  </style>
+    .neighbors-good { color: #455a3b; }
+    .neighbors-bad { color: #934b40; }
+    </style>
 </head>
 
 <body>
@@ -144,6 +146,8 @@
     </div>
 
     <section class="growing-guide" id="growingGuide" hidden></section>
+
+    <section class="growing-guide" id="neighbors" hidden></section>
 
     <button id="addButton" hidden>
       Pridať do Seed Mate
@@ -247,8 +251,46 @@
     }).catch(error => { console.warn(error); return undefined; });
     let revision = 0;
     const cache = new Map();
+
+    const neighborLabels = {
+      sk: ['Kombinované pestovanie', 'Vhodní susedia', 'Nevhodní susedia', 'Orientačné odporúčania pre kombinované pestovanie; účinok závisí od podmienok.'],
+      cs: ['Kombinované pěstování', 'Vhodní sousedé', 'Nevhodní sousedé', 'Orientační doporučení pro kombinované pěstování; účinek závisí na podmínkách.'],
+      en: ['Companion planting', 'Good companions', 'Poor companions', 'General companion planting suggestions; effects depend on growing conditions.']
+    };
+    const compatibilityPromise = fetch('./compatibility.json', {cache:'no-cache'}).then(r => {
+      if (!r.ok) throw new Error('Compatibility unavailable');
+      return r.json();
+    }).catch(e => { console.warn(e); return null; });
+    async function renderNeighbors(lang, current) {
+      const section = document.getElementById('neighbors');
+      section.hidden = true;
+      section.replaceChildren();
+      const [id, data] = await Promise.all([plantIdPromise, compatibilityPromise]);
+      if (current !== revision || !id || !data) return;
+      const relation = data.relations[id];
+      if (!relation || !(relation.good.length || relation.bad.length)) return;
+      const labels = neighborLabels[lang];
+      const heading = document.createElement('h2');
+      heading.textContent = labels[0];
+      section.append(heading);
+      ['good','bad'].forEach((key,i) => {
+        if (!relation[key].length) return;
+        const paragraph = document.createElement('p');
+        const label = document.createElement('strong');
+        label.className = 'neighbors-' + key;
+        label.textContent = (i === 0 ? '✓ ' : '✕ ') + labels[i+1] + ': ';
+        paragraph.append(label, document.createTextNode(relation[key].map(id => data.names[lang][id]).join(', ')));
+        section.append(paragraph);
+      });
+      const note = document.createElement('small');
+      note.textContent = labels[3];
+      section.append(note);
+      section.hidden = false;
+    }
+
     async function setLanguage(lang) {
       const current = ++revision;
+      renderNeighbors(lang, current);
       const t = translations[lang];
       document.documentElement.lang = lang;
       document.title = t.title;

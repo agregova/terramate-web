@@ -1,0 +1,596 @@
+{
+  "relations": {
+    "artichoke": {
+      "good": [
+        "corn"
+      ],
+      "bad": []
+    },
+    "basil": {
+      "good": [
+        "tomato"
+      ],
+      "bad": []
+    },
+    "eggplant": {
+      "good": [
+        "broadBean"
+      ],
+      "bad": []
+    },
+    "sweetPotato": {
+      "good": [
+        "corn",
+        "radish"
+      ],
+      "bad": []
+    },
+    "broadBean": {
+      "good": [
+        "eggplant",
+        "pea",
+        "cabbage",
+        "corn",
+        "lettuce",
+        "spinach",
+        "pumpkin",
+        "cucumber",
+        "celery",
+        "potato"
+      ],
+      "bad": [
+        "garlic",
+        "fennel"
+      ]
+    },
+    "broccoli": {
+      "good": [
+        "celery"
+      ],
+      "bad": []
+    },
+    "garlic": {
+      "good": [
+        "beet",
+        "carrot",
+        "tomato",
+        "cucumber"
+      ],
+      "bad": [
+        "broadBean",
+        "bean",
+        "pea"
+      ]
+    },
+    "onion": {
+      "good": [
+        "zucchini",
+        "beet",
+        "kohlrabi",
+        "carrot",
+        "pepper",
+        "pattypan",
+        "lettuce",
+        "cucumber"
+      ],
+      "bad": [
+        "bean",
+        "pea",
+        "tomato",
+        "parsnip",
+        "parsley",
+        "leek",
+        "potato"
+      ]
+    },
+    "zucchini": {
+      "good": [
+        "onion"
+      ],
+      "bad": []
+    },
+    "beet": {
+      "good": [
+        "garlic",
+        "onion",
+        "pea",
+        "kohlrabi",
+        "cucumber"
+      ],
+      "bad": [
+        "corn",
+        "tomato",
+        "leek",
+        "lettuce",
+        "potato"
+      ]
+    },
+    "blackRadish": {
+      "good": [
+        "leek",
+        "lettuce"
+      ],
+      "bad": []
+    },
+    "bean": {
+      "good": [
+        "corn",
+        "radish",
+        "cucumber",
+        "celery"
+      ],
+      "bad": [
+        "garlic",
+        "onion",
+        "leek"
+      ]
+    },
+    "fennel": {
+      "good": [
+        "pea",
+        "lettuce",
+        "cucumber"
+      ],
+      "bad": [
+        "broadBean",
+        "tomato"
+      ]
+    },
+    "pea": {
+      "good": [
+        "beet",
+        "broadBean",
+        "fennel",
+        "kohlrabi",
+        "cabbage",
+        "corn",
+        "carrot",
+        "radish",
+        "lettuce",
+        "pumpkin",
+        "cucumber"
+      ],
+      "bad": [
+        "garlic",
+        "onion",
+        "cauliflower",
+        "tomato",
+        "leek",
+        "potato"
+      ]
+    },
+    "kohlrabi": {
+      "good": [
+        "onion",
+        "beet",
+        "pea",
+        "leek",
+        "radish",
+        "lettuce",
+        "asparagus",
+        "spinach",
+        "celery",
+        "potato"
+      ],
+      "bad": [
+        "cucumber"
+      ]
+    },
+    "cabbage": {
+      "good": [
+        "broadBean",
+        "pea",
+        "chard",
+        "leek",
+        "radish",
+        "lettuce",
+        "spinach",
+        "cucumber"
+      ],
+      "bad": []
+    },
+    "cauliflower": {
+      "good": [
+        "celery"
+      ],
+      "bad": [
+        "pea",
+        "tomato",
+        "potato"
+      ]
+    },
+    "kale": {
+      "good": [
+        "potato"
+      ],
+      "bad": [
+        "tomato"
+      ]
+    },
+    "corn": {
+      "good": [
+        "artichoke",
+        "sweetPotato",
+        "broadBean",
+        "bean",
+        "pea",
+        "melon",
+        "parsnip",
+        "radish",
+        "lettuce",
+        "pumpkin",
+        "cucumber",
+        "potato"
+      ],
+      "bad": [
+        "beet",
+        "celery"
+      ]
+    },
+    "chard": {
+      "good": [
+        "cabbage",
+        "carrot",
+        "radish"
+      ],
+      "bad": []
+    },
+    "melon": {
+      "good": [
+        "corn",
+        "pattypan"
+      ],
+      "bad": []
+    },
+    "carrot": {
+      "good": [
+        "garlic",
+        "onion",
+        "pea",
+        "chard",
+        "pepper",
+        "tomato",
+        "leek",
+        "radish",
+        "lettuce",
+        "celery"
+      ],
+      "bad": [
+        "parsnip"
+      ]
+    },
+    "pepper": {
+      "good": [
+        "onion",
+        "carrot",
+        "tomato",
+        "leek"
+      ],
+      "bad": []
+    },
+    "tomato": {
+      "good": [
+        "basil",
+        "garlic",
+        "carrot",
+        "pepper",
+        "parsley",
+        "leek",
+        "radish",
+        "lettuce",
+        "asparagus",
+        "spinach",
+        "celery"
+      ],
+      "bad": [
+        "broccoli",
+        "onion",
+        "beet",
+        "fennel",
+        "pea",
+        "cauliflower",
+        "kale",
+        "parsnip",
+        "potato"
+      ]
+    },
+    "parsnip": {
+      "good": [
+        "corn"
+      ],
+      "bad": [
+        "onion",
+        "carrot",
+        "tomato",
+        "lettuce",
+        "celery"
+      ]
+    },
+    "pattypan": {
+      "good": [
+        "onion",
+        "melon"
+      ],
+      "bad": []
+    },
+    "parsley": {
+      "good": [
+        "tomato",
+        "radish",
+        "asparagus"
+      ],
+      "bad": [
+        "onion",
+        "lettuce"
+      ]
+    },
+    "leek": {
+      "good": [
+        "blackRadish",
+        "kohlrabi",
+        "cabbage",
+        "carrot",
+        "pepper",
+        "tomato",
+        "lettuce",
+        "celery"
+      ],
+      "bad": [
+        "onion",
+        "beet",
+        "bean",
+        "pea"
+      ]
+    },
+    "radish": {
+      "good": [
+        "sweetPotato",
+        "pea",
+        "kohlrabi",
+        "cabbage",
+        "corn",
+        "chard",
+        "tomato",
+        "parsley",
+        "lettuce",
+        "spinach",
+        "pumpkin"
+      ],
+      "bad": []
+    },
+    "lettuce": {
+      "good": [
+        "broadBean",
+        "onion",
+        "blackRadish",
+        "fennel",
+        "pea",
+        "kohlrabi",
+        "cabbage",
+        "corn",
+        "carrot",
+        "tomato",
+        "leek",
+        "radish",
+        "asparagus",
+        "pumpkin",
+        "cucumber",
+        "celery"
+      ],
+      "bad": [
+        "beet",
+        "parsnip",
+        "parsley",
+        "potato"
+      ]
+    },
+    "asparagus": {
+      "good": [
+        "kohlrabi",
+        "tomato",
+        "parsley",
+        "lettuce",
+        "celery",
+        "potato"
+      ],
+      "bad": []
+    },
+    "spinach": {
+      "good": [
+        "broadBean",
+        "kohlrabi",
+        "cabbage",
+        "tomato",
+        "radish"
+      ],
+      "bad": [
+        "potato"
+      ]
+    },
+    "pumpkin": {
+      "good": [
+        "broadBean",
+        "pea",
+        "corn",
+        "radish",
+        "lettuce",
+        "celery"
+      ],
+      "bad": [
+        "potato"
+      ]
+    },
+    "cucumber": {
+      "good": [
+        "broadBean",
+        "garlic",
+        "onion",
+        "beet",
+        "bean",
+        "fennel",
+        "pea",
+        "cabbage",
+        "corn",
+        "lettuce"
+      ],
+      "bad": [
+        "kohlrabi",
+        "radish",
+        "potato"
+      ]
+    },
+    "celery": {
+      "good": [
+        "broadBean",
+        "broccoli",
+        "bean",
+        "kohlrabi",
+        "cauliflower",
+        "carrot",
+        "tomato",
+        "leek",
+        "lettuce",
+        "spinach"
+      ],
+      "bad": [
+        "corn",
+        "parsnip",
+        "cucumber"
+      ]
+    },
+    "potato": {
+      "good": [
+        "broadBean",
+        "kohlrabi",
+        "kale",
+        "corn",
+        "spinach"
+      ],
+      "bad": [
+        "onion",
+        "beet",
+        "pea",
+        "cauliflower",
+        "tomato",
+        "asparagus",
+        "pumpkin"
+      ]
+    }
+  },
+  "names": {
+    "sk": {
+      "artichoke": "Artičok",
+      "basil": "Bazalka",
+      "eggplant": "Baklažán",
+      "sweetPotato": "Batát",
+      "broadBean": "Bôb",
+      "broccoli": "Brokolica",
+      "garlic": "Cesnak",
+      "onion": "Cibuľa",
+      "zucchini": "Cuketa",
+      "beet": "Cvikla",
+      "blackRadish": "Čierna reďkev",
+      "bean": "Fazuľa – kríčková / ťahavá",
+      "fennel": "Fenikel",
+      "pea": "Hrach",
+      "kohlrabi": "Kaleráb",
+      "cabbage": "Kapusta",
+      "cauliflower": "Karfiol",
+      "kale": "Kel",
+      "corn": "Kukurica",
+      "chard": "Mangold",
+      "melon": "Melón",
+      "carrot": "Mrkva",
+      "pepper": "Paprika",
+      "tomato": "Paradajka",
+      "parsnip": "Paštrnák",
+      "pattypan": "Patizón",
+      "parsley": "Petržlen",
+      "leek": "Pór",
+      "radish": "Reďkovka",
+      "lettuce": "Šalát",
+      "asparagus": "Špargľa",
+      "spinach": "Špenát",
+      "pumpkin": "Tekvica",
+      "cucumber": "Uhorka",
+      "celery": "Zeler",
+      "potato": "Zemiak"
+    },
+    "cs": {
+      "artichoke": "Artyčok",
+      "basil": "Bazalka",
+      "eggplant": "Lilek",
+      "sweetPotato": "Batát",
+      "broadBean": "Bob",
+      "broccoli": "Brokolice",
+      "garlic": "Česnek",
+      "onion": "Cibule",
+      "zucchini": "Cuketa",
+      "beet": "Řepa",
+      "blackRadish": "Černá ředkev",
+      "bean": "Fazole – keřová / tyčková",
+      "fennel": "Fenykl",
+      "pea": "Hrách",
+      "kohlrabi": "Kedluben",
+      "cabbage": "Zelí",
+      "cauliflower": "Květák",
+      "kale": "Kadeřávek",
+      "corn": "Kukuřice",
+      "chard": "Mangold",
+      "melon": "Meloun",
+      "carrot": "Mrkev",
+      "pepper": "Paprika",
+      "tomato": "Rajče",
+      "parsnip": "Pastinák",
+      "pattypan": "Patizon",
+      "parsley": "Petrželka",
+      "leek": "Pór",
+      "radish": "Ředkvička",
+      "lettuce": "Salát",
+      "asparagus": "Chřest",
+      "spinach": "Špenát",
+      "pumpkin": "Dýně",
+      "cucumber": "Okurka",
+      "celery": "Celer",
+      "potato": "Brambor"
+    },
+    "en": {
+      "artichoke": "Artichoke",
+      "basil": "Basil",
+      "eggplant": "Eggplant",
+      "sweetPotato": "Sweet potato",
+      "broadBean": "Broad bean",
+      "broccoli": "Broccoli",
+      "garlic": "Garlic",
+      "onion": "Onion",
+      "zucchini": "Zucchini",
+      "beet": "Beetroot",
+      "blackRadish": "Black radish",
+      "bean": "Bean - bush / climbing",
+      "fennel": "Fennel",
+      "pea": "Pea",
+      "kohlrabi": "Kohlrabi",
+      "cabbage": "Cabbage",
+      "cauliflower": "Cauliflower",
+      "kale": "Kale",
+      "corn": "Corn",
+      "chard": "Chard",
+      "melon": "Melon",
+      "carrot": "Carrot",
+      "pepper": "Pepper",
+      "tomato": "Tomato",
+      "parsnip": "Parsnip",
+      "pattypan": "Pattypan",
+      "parsley": "Parsley",
+      "leek": "Leek",
+      "radish": "Radish",
+      "lettuce": "Lettuce",
+      "asparagus": "Asparagus",
+      "spinach": "Spinach",
+      "pumpkin": "Pumpkin",
+      "cucumber": "Cucumber",
+      "celery": "Celery",
+      "potato": "Potato"
+    }
+  }
+}
