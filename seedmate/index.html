@@ -30,20 +30,36 @@
 
     </script>
 
-    <!-- Track installed PWA opens -->
-    <script>
-      window.addEventListener('load', function () {
-        const isStandalone =
-          window.matchMedia('(display-mode: standalone)').matches ||
-          window.navigator.standalone === true;
+	<!-- Track installed PWA opens -->
+	<script>
+	  window.addEventListener('load', function () {
+		const isStandalone =
+		  window.matchMedia('(display-mode: standalone)').matches ||
+		  window.navigator.standalone === true;
 
-        if (isStandalone && typeof gtag === 'function') {
-          gtag('event', 'pwa_standalone_open', {
-            app_name: 'Seed Mate'
-          });
-        }
-      });
-    </script>
+		if (!isStandalone || typeof gtag !== 'function') {
+		  return;
+		}
+
+		gtag('event', 'pwa_standalone_open', {
+		  app_name: 'Seed Mate'
+		});
+
+		try {
+		  const storageKey = 'seedmate_pwa_first_launch';
+
+		  if (!localStorage.getItem(storageKey)) {
+			gtag('event', 'pwa_first_launch', {
+			  app_name: 'Seed Mate'
+			});
+
+			localStorage.setItem(storageKey, 'true');
+		  }
+		} catch (error) {
+		  console.warn('PWA tracking storage unavailable.');
+		}
+	  });
+	</script>
 
   <base href="/seedmate/">
 
