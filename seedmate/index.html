@@ -29,37 +29,37 @@
   gtag('config', 'G-Z87QJ7DY18');
 
     </script>
+    
+    <!-- Track installed PWA opens -->
+    <script>
+      window.addEventListener('load', function () {
+        const isStandalone =
+          window.matchMedia('(display-mode: standalone)').matches ||
+          window.navigator.standalone === true;
 
-	<!-- Track installed PWA opens -->
-	<script>
-	  window.addEventListener('load', function () {
-		const isStandalone =
-		  window.matchMedia('(display-mode: standalone)').matches ||
-		  window.navigator.standalone === true;
+        if (!isStandalone || typeof gtag !== 'function') {
+          return;
+        }
 
-		if (!isStandalone || typeof gtag !== 'function') {
-		  return;
-		}
+        gtag('event', 'pwa_standalone_open', {
+          app_name: 'Seed Mate'
+        });
 
-		gtag('event', 'pwa_standalone_open', {
-		  app_name: 'Seed Mate'
-		});
+        try {
+          const storageKey = 'seedmate_pwa_first_launch';
 
-		try {
-		  const storageKey = 'seedmate_pwa_first_launch';
+          if (!localStorage.getItem(storageKey)) {
+            gtag('event', 'pwa_first_launch', {
+              app_name: 'Seed Mate'
+            });
 
-		  if (!localStorage.getItem(storageKey)) {
-			gtag('event', 'pwa_first_launch', {
-			  app_name: 'Seed Mate'
-			});
-
-			localStorage.setItem(storageKey, 'true');
-		  }
-		} catch (error) {
-		  console.warn('PWA tracking storage unavailable.');
-		}
-	  });
-	</script>
+            localStorage.setItem(storageKey, 'true');
+          }
+        } catch (error) {
+          console.warn('PWA tracking storage unavailable.');
+        }
+      });
+    </script>
 
   <base href="/seedmate/">
 
@@ -81,6 +81,24 @@
 </head>
 
 <body>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', function () {
+        navigator.serviceWorker
+          .register('./service_worker.js', {
+            scope: './',
+            updateViaCache: 'none'
+          })
+          .then(function (registration) {
+            console.log('Seed Mate service worker registered');
+          })
+          .catch(function (error) {
+            console.error('Service worker registration failed:', error);
+          });
+      });
+    }
+  </script>
+
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>
